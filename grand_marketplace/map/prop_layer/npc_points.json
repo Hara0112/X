@@ -1,0 +1,236 @@
+[
+ {
+  "id": "auction_clerk",
+  "name": "Auction House Clerk",
+  "service": "auction",
+  "x": 32.0,
+  "y": 10.9,
+  "rect": [
+   30.5,
+   12.05,
+   3.0,
+   1.3
+  ]
+ },
+ {
+  "id": "bank_keeper",
+  "name": "Bank Keeper",
+  "service": "bank",
+  "x": 8.0,
+  "y": 10.9,
+  "rect": [
+   6.3,
+   12.05,
+   3.4,
+   1.3
+  ]
+ },
+ {
+  "id": "storage_keeper",
+  "name": "Storage Keeper",
+  "service": "storage",
+  "x": 17.0,
+  "y": 10.9,
+  "rect": [
+   15.6,
+   12.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "relic_merchant",
+  "name": "Relic Merchant",
+  "service": "relics",
+  "x": 49.1,
+  "y": 10.9,
+  "rect": [
+   47.7,
+   12.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "rare_equipment_merchant",
+  "name": "Rare Equipment Merchant",
+  "service": "rare_equipment",
+  "x": 55.9,
+  "y": 10.9,
+  "rect": [
+   54.5,
+   12.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "weapon_merchant",
+  "name": "Weapon Merchant",
+  "service": "weapons",
+  "x": 7.5,
+  "y": 20.9,
+  "rect": [
+   6.1,
+   22.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "armor_merchant",
+  "name": "Armor Merchant",
+  "service": "armor",
+  "x": 15.5,
+  "y": 20.9,
+  "rect": [
+   14.1,
+   22.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "enchantment_merchant",
+  "name": "Enchantment Merchant",
+  "service": "enchant",
+  "x": 49.0,
+  "y": 20.9,
+  "rect": [
+   47.6,
+   22.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "special_item_trader",
+  "name": "Special Item Trader",
+  "service": "special",
+  "x": 57.0,
+  "y": 20.9,
+  "rect": [
+   55.6,
+   22.05,
+   2.8,
+   1.3
+  ]
+ },
+ {
+  "id": "blacksmith",
+  "name": "Blacksmith",
+  "service": "smithing",
+  "x": 8.5,
+  "y": 31.9,
+  "rect": [
+   7.3,
+   33.05,
+   2.4,
+   1.3
+  ]
+ },
+ {
+  "id": "potion_merchant",
+  "name": "Potion Merchant",
+  "service": "potions",
+  "x": 6.6,
+  "y": 42.42,
+  "rect": [
+   5.1,
+   43.35,
+   3.0,
+   1.1
+  ]
+ },
+ {
+  "id": "material_merchant",
+  "name": "Material Merchant",
+  "service": "materials",
+  "x": 13.8,
+  "y": 42.42,
+  "rect": [
+   12.3,
+   43.35,
+   3.0,
+   1.1
+  ]
+ },
+ {
+  "id": "general_goods_merchant",
+  "name": "General Goods Merchant",
+  "service": "general_goods",
+  "x": 18.1,
+  "y": 42.42,
+  "rect": [
+   16.1,
+   43.35,
+   4.0,
+   1.1
+  ]
+ },
+ {
+  "id": "trade_booth_13",
+  "name": "Trading Counter",
+  "service": "player_trade",
+  "x": 26.0,
+  "y": 37.7,
+  "rect": [
+   24.1,
+   39.1,
+   3.8,
+   1.4
+  ]
+ },
+ {
+  "id": "trade_booth_14",
+  "name": "Trading Counter",
+  "service": "player_trade",
+  "x": 38.0,
+  "y": 37.7,
+  "rect": [
+   36.1,
+   39.1,
+   3.8,
+   1.4
+  ]
+ },
+ {
+  "id": "trade_booth_15",
+  "name": "Trading Counter",
+  "service": "player_trade",
+  "x": 26.0,
+  "y": 40.7,
+  "rect": [
+   24.1,
+   42.1,
+   3.8,
+   1.4
+  ]
+ },
+ {
+  "id": "trade_booth_16",
+  "name": "Trading Counter",
+  "service": "player_trade",
+  "x": 38.0,
+  "y": 40.7,
+  "rect": [
+   36.1,
+   42.1,
+   3.8,
+   1.4
+  ]
+ },
+ {
+  "id": "trade_registrar",
+  "name": "Merchant Registration",
+  "service": "registration",
+  "x": 26.4,
+  "y": 35.6,
+  "rect": [
+   25.0,
+   36.6,
+   3.0,
+   1.2
+  ]
+ }
+]

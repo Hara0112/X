@@ -1,0 +1,36 @@
+class_name KaelenController
+extends HeroBase
+## Kaelen - Xạ thủ bắn tỉa. Cơ chế riêng: FOCUS.
+##  - Đứng yên một lúc thì Focus tự tăng; mỗi phát Quick Shot trúng cũng cộng Focus.
+##  - Deadeye Shot tiêu hao toàn bộ Focus để tăng sát thương theo từng điểm Focus.
+
+var _still_time := 0.0
+var _focus: Dictionary = {}
+
+
+func _hero_ready() -> void:
+    _focus = cfg["focus"]
+
+
+func _hero_tick(delta: float) -> void:
+    if is_neutral() and velocity.length() < 5.0:
+        _still_time += delta
+        if _still_time >= float(_focus["still_delay"]):
+            add_resource(float(_focus["still_gain_per_sec"]) * delta)
+    else:
+        _still_time = 0.0
+
+
+func _modify_event(_skill_id: String, ev: Dictionary) -> Dictionary:
+    if not ev.get("uses_focus", false):
+        return ev
+    var e := ev.duplicate()
+    e["damage_mult"] = float(ev["damage_mult"]) + resource * float(_focus["deadeye_bonus_per_point"])
+    resource = 0.0
+    return e
+
+
+func _on_hit_dealt(_target: Node, _info: Dictionary, ev: Dictionary) -> void:
+    var gain := float(ev.get("hit_gain", 0.0))
+    if gain > 0.0:
+        add_resource(gain)

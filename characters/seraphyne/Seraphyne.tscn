@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://characters/seraphyne/seraphyne_controller.gd" id="1"]
+
+[sub_resource type="CapsuleShape2D" id="body_shape"]
+radius = 6.0
+height = 16.0
+
+[node name="Seraphyne" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("1")
+hero_id = "mage"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body_shape")
+
+[node name="Visuals" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position_smoothing_enabled = true

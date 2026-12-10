@@ -1,0 +1,3226 @@
+[gd_scene load_steps=191 format=3]
+
+[ext_resource type="Script" path="res://grand_marketplace/map/ground_layer/ground_builder.gd" id="1"]
+[ext_resource type="Script" path="res://grand_marketplace/map/prop_layer/interaction_point.gd" id="2"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/pond_water_0.png" id="3"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/pond_water_1.png" id="4"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/pond_water_2.png" id="5"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/pond_water_3.png" id="6"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/rug_green.png" id="7"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/rug_red.png" id="8"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/plaza_medallion.png" id="9"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/puddle_a.png" id="10"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/puddle_b.png" id="11"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/leaves_a.png" id="12"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/leaves_b.png" id="13"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/stones_a.png" id="14"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/crack_a.png" id="15"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/crack_b.png" id="16"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/shadows/shadow_layer.png" id="17"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/fountain_water_0.png" id="18"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/fountain_water_1.png" id="19"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/fountain_water_2.png" id="20"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/water/fountain_water_3.png" id="21"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/tree_b.png" id="22"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/bush_a.png" id="23"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/lighting/lantern_post.png" id="24"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/auction_house/b_auction.png" id="25"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/bank/b_bank.png" id="26"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/merchant_shops/b_storage.png" id="27"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/special_shops/b_premium.png" id="28"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/bench_wood.png" id="29"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/potted_flower.png" id="30"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/barrel_a.png" id="31"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/pedestal_cyan.png" id="32"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/pedestal_violet.png" id="33"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/crate_1.png" id="34"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/crate_0.png" id="35"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/case_relic.png" id="36"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/case_gem.png" id="37"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/crystal_cyan.png" id="38"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/crystal_violet.png" id="39"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/planter_a.png" id="40"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/sack_brown.png" id="41"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_auction.png" id="42"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_bank.png" id="43"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/guard_post.png" id="44"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_storage.png" id="45"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_relic.png" id="46"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_rare.png" id="47"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/potted_a.png" id="48"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/well.png" id="49"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/bush_flower.png" id="50"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/tree_a.png" id="51"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/bench_stone.png" id="52"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/shelf_scrolls.png" id="53"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/merchant_shops/b_weapon.png" id="54"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/merchant_shops/b_armor.png" id="55"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/special_shops/b_enchant.png" id="56"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/special_shops/b_special.png" id="57"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/crystal_green.png" id="58"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/flowerbed_a.png" id="59"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/flowerbed_c.png" id="60"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/lighting/lantern_ground.png" id="61"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/crate_ore.png" id="62"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/barrel_b.png" id="63"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/rack_shield.png" id="64"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/mannequin_a.png" id="65"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/mannequin_b.png" id="66"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/rack_sword.png" id="67"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/rack_spear.png" id="68"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/sack_cream.png" id="69"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/basket_herb.png" id="70"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/lighting/banner_red.png" id="71"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/lighting/banner_green.png" id="72"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_weapon.png" id="73"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_armor.png" id="74"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_enchant.png" id="75"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_special.png" id="76"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/fountain.png" id="77"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/flowerbed_b.png" id="78"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/tool_rack.png" id="79"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/furnace.png" id="80"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/umbrella_red.png" id="81"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/umbrella_green.png" id="82"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/umbrella_blue.png" id="83"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/chair_wood.png" id="84"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/blacksmith/b_blacksmith.png" id="85"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/tree_d.png" id="86"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/anvil.png" id="87"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/sign_post.png" id="88"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/trough.png" id="89"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/table_round_wood.png" id="90"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_blacksmith.png" id="91"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_food_back.png" id="92"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_bread_back.png" id="93"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_food_counter.png" id="94"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/reg_desk.png" id="95"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/market_board.png" id="96"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/notice_board.png" id="97"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_bread_counter.png" id="98"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/auction_board.png" id="99"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/crate_fruit.png" id="100"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_fruit_back.png" id="101"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_veg_back.png" id="102"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_herb_back.png" id="103"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_fruit_counter.png" id="104"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_veg_counter.png" id="105"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_herb_counter.png" id="106"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/platform_trade.png" id="107"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/furniture/counter_trade.png" id="108"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/basket_apple.png" id="109"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/crate_veg.png" id="110"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/basket_orange.png" id="111"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/decorations/small_fountain.png" id="112"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/cart_apple.png" id="113"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_potion_back.png" id="114"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_material_back.png" id="115"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_general_wide_back.png" id="116"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_potion_counter.png" id="117"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_material_counter.png" id="118"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/market/stall_general_wide_counter.png" id="119"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/props/nature/tree_c.png" id="120"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/buildings/special_shops/gate.png" id="121"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/sunlight/ground_lighting.png" id="122"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/sunlight/sunbeams.png" id="123"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/lighting/decor_glow.png" id="124"]
+[ext_resource type="Texture2D" path="res://grand_marketplace/effects/sunlight/ambient_overlay.png" id="125"]
+
+[sub_resource type="CanvasItemMaterial" id="sub_1"]
+blend_mode = 1
+
+[sub_resource type="SpriteFrames" id="sub_2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="SpriteFrames" id="sub_3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}],
+"loop": true,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="sub_4"]
+size = Vector2(96.0, 41.6)
+
+[sub_resource type="RectangleShape2D" id="sub_5"]
+size = Vector2(108.8, 41.6)
+
+[sub_resource type="RectangleShape2D" id="sub_6"]
+size = Vector2(89.6, 41.6)
+
+[sub_resource type="RectangleShape2D" id="sub_7"]
+size = Vector2(76.8, 41.6)
+
+[sub_resource type="RectangleShape2D" id="sub_8"]
+size = Vector2(96.0, 35.2)
+
+[sub_resource type="RectangleShape2D" id="sub_9"]
+size = Vector2(128.0, 35.2)
+
+[sub_resource type="RectangleShape2D" id="sub_10"]
+size = Vector2(121.6, 44.8)
+
+[sub_resource type="RectangleShape2D" id="sub_11"]
+size = Vector2(96.0, 38.4)
+
+[sub_resource type="RectangleShape2D" id="sub_12"]
+size = Vector2(2048, 64)
+
+[sub_resource type="RectangleShape2D" id="sub_13"]
+size = Vector2(800, 64)
+
+[sub_resource type="RectangleShape2D" id="sub_14"]
+size = Vector2(64, 1536)
+
+[sub_resource type="RectangleShape2D" id="sub_15"]
+size = Vector2(2048, 40)
+
+[sub_resource type="RectangleShape2D" id="sub_16"]
+size = Vector2(570, 250)
+
+[sub_resource type="RectangleShape2D" id="sub_17"]
+size = Vector2(314, 218)
+
+[sub_resource type="RectangleShape2D" id="sub_18"]
+size = Vector2(186, 186)
+
+[sub_resource type="RectangleShape2D" id="sub_19"]
+size = Vector2(474, 218)
+
+[sub_resource type="RectangleShape2D" id="sub_20"]
+size = Vector2(218, 154)
+
+[sub_resource type="RectangleShape2D" id="sub_21"]
+size = Vector2(250, 154)
+
+[sub_resource type="RectangleShape2D" id="sub_22"]
+size = Vector2(186, 154)
+
+[sub_resource type="RectangleShape2D" id="sub_23"]
+size = Vector2(282, 154)
+
+[sub_resource type="RectangleShape2D" id="sub_24"]
+size = Vector2(160, 160)
+
+[sub_resource type="RectangleShape2D" id="sub_25"]
+size = Vector2(124, 100)
+
+[sub_resource type="RectangleShape2D" id="sub_26"]
+size = Vector2(60, 24)
+
+[sub_resource type="RectangleShape2D" id="sub_27"]
+size = Vector2(40, 10)
+
+[sub_resource type="RectangleShape2D" id="sub_28"]
+size = Vector2(8, 6)
+
+[sub_resource type="RectangleShape2D" id="sub_29"]
+size = Vector2(14, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_30"]
+size = Vector2(12, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_31"]
+size = Vector2(26, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_32"]
+size = Vector2(32, 14)
+
+[sub_resource type="RectangleShape2D" id="sub_33"]
+size = Vector2(34, 18)
+
+[sub_resource type="RectangleShape2D" id="sub_34"]
+size = Vector2(94, 14)
+
+[sub_resource type="RectangleShape2D" id="sub_35"]
+size = Vector2(44, 22)
+
+[sub_resource type="RectangleShape2D" id="sub_36"]
+size = Vector2(78, 14)
+
+[sub_resource type="RectangleShape2D" id="sub_37"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_38"]
+size = Vector2(16, 10)
+
+[sub_resource type="RectangleShape2D" id="sub_39"]
+size = Vector2(24, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_40"]
+size = Vector2(11, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_41"]
+size = Vector2(44, 14)
+
+[sub_resource type="RectangleShape2D" id="sub_42"]
+size = Vector2(22, 10)
+
+[sub_resource type="RectangleShape2D" id="sub_43"]
+size = Vector2(50, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_44"]
+size = Vector2(10, 6)
+
+[sub_resource type="RectangleShape2D" id="sub_45"]
+size = Vector2(16, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_46"]
+size = Vector2(38, 14)
+
+[sub_resource type="RectangleShape2D" id="sub_47"]
+size = Vector2(62, 14)
+
+[sub_resource type="RectangleShape2D" id="sub_48"]
+size = Vector2(26, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_49"]
+size = Vector2(54, 24)
+
+[sub_resource type="RectangleShape2D" id="sub_50"]
+size = Vector2(40, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_51"]
+size = Vector2(90, 48)
+
+[sub_resource type="RectangleShape2D" id="sub_52"]
+size = Vector2(122, 48)
+
+[sub_resource type="RectangleShape2D" id="sub_53"]
+size = Vector2(50, 18)
+
+[sub_resource type="RectangleShape2D" id="sub_54"]
+size = Vector2(34, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_55"]
+size = Vector2(108, 26)
+
+[sub_resource type="RectangleShape2D" id="sub_56"]
+size = Vector2(86, 24)
+
+[sub_resource type="RectangleShape2D" id="sub_57"]
+size = Vector2(74, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_58"]
+size = Vector2(52, 10)
+
+[sub_resource type="RectangleShape2D" id="sub_59"]
+size = Vector2(38, 10)
+
+[sub_resource type="RectangleShape2D" id="sub_60"]
+size = Vector2(30, 12)
+
+[sub_resource type="RectangleShape2D" id="sub_61"]
+size = Vector2(52, 26)
+
+[sub_resource type="RectangleShape2D" id="sub_62"]
+size = Vector2(18, 8)
+
+[sub_resource type="RectangleShape2D" id="sub_63"]
+size = Vector2(92, 24)
+
+[sub_resource type="RectangleShape2D" id="sub_64"]
+size = Vector2(26, 26)
+
+[node name="GrandMarketplace" type="Node2D"]
+
+[node name="GroundLayer" type="TileMapLayer" parent="."]
+script = ExtResource("1")
+
+[node name="GroundDecals" type="Node2D" parent="."]
+
+[node name="PondWater" type="AnimatedSprite2D" parent="GroundDecals"]
+position = Vector2(1696, 1216)
+centered = false
+sprite_frames = SubResource("sub_2")
+autoplay = "default"
+
+[node name="rug_green_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(886, 1284)
+centered = false
+texture = ExtResource("7")
+
+[node name="rug_red_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1074, 1288)
+centered = false
+texture = ExtResource("8")
+
+[node name="plaza_medallion_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(864, 608)
+centered = false
+texture = ExtResource("9")
+
+[node name="puddle_a_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(817, 782)
+centered = false
+texture = ExtResource("10")
+
+[node name="puddle_b_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1157, 738)
+centered = false
+texture = ExtResource("11")
+
+[node name="puddle_b_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(981, 409)
+centered = false
+texture = ExtResource("11")
+
+[node name="puddle_a_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(433, 1089)
+centered = false
+texture = ExtResource("10")
+
+[node name="puddle_a_3" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1515, 762)
+centered = false
+texture = ExtResource("10")
+
+[node name="puddle_b_3" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1237, 1276)
+centered = false
+texture = ExtResource("11")
+
+[node name="leaves_a_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(294, 740)
+centered = false
+texture = ExtResource("12")
+
+[node name="leaves_b_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1364, 953)
+centered = false
+texture = ExtResource("13")
+
+[node name="leaves_a_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1007, 1172)
+centered = false
+texture = ExtResource("12")
+
+[node name="stones_a_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(789, 796)
+centered = false
+texture = ExtResource("14")
+
+[node name="stones_a_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1669, 748)
+centered = false
+texture = ExtResource("14")
+
+[node name="crack_a_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(193, 1084)
+centered = false
+texture = ExtResource("15")
+
+[node name="crack_b_1" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1169, 1102)
+centered = false
+texture = ExtResource("16")
+
+[node name="crack_a_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(977, 572)
+centered = false
+texture = ExtResource("15")
+
+[node name="leaves_b_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(580, 390)
+centered = false
+texture = ExtResource("13")
+
+[node name="leaves_a_3" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1609, 986)
+centered = false
+texture = ExtResource("12")
+
+[node name="rug_red_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1502, 997)
+centered = false
+texture = ExtResource("8")
+
+[node name="rug_green_2" type="Sprite2D" parent="GroundDecals"]
+position = Vector2(1712, 993)
+centered = false
+texture = ExtResource("7")
+
+[node name="ShadowLayer" type="Sprite2D" parent="."]
+position = Vector2(0, 0)
+centered = false
+texture = ExtResource("17")
+
+[node name="Sorted" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="PlayerSpawn" type="Marker2D" parent="Sorted"]
+position = Vector2(1024, 1272)
+
+[node name="tree_b_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(69, 208)
+centered = false
+texture = ExtResource("22")
+offset = Vector2(0, -65)
+
+[node name="bush_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(594, 281)
+centered = false
+texture = ExtResource("23")
+offset = Vector2(0, -21)
+
+[node name="bush_a_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(418, 307)
+centered = false
+texture = ExtResource("23")
+offset = Vector2(0, -22)
+
+[node name="lantern_post_13" type="Sprite2D" parent="Sorted"]
+position = Vector2(1414, 313)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_14" type="Sprite2D" parent="Sorted"]
+position = Vector2(1939, 313)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="b_auction" type="Sprite2D" parent="Sorted"]
+position = Vector2(736, 320)
+centered = false
+texture = ExtResource("25")
+offset = Vector2(0, -256)
+
+[node name="b_bank" type="Sprite2D" parent="Sorted"]
+position = Vector2(96, 320)
+centered = false
+texture = ExtResource("26")
+offset = Vector2(0, -224)
+
+[node name="b_storage" type="Sprite2D" parent="Sorted"]
+position = Vector2(448, 320)
+centered = false
+texture = ExtResource("27")
+offset = Vector2(0, -192)
+
+[node name="b_premium" type="Sprite2D" parent="Sorted"]
+position = Vector2(1440, 320)
+centered = false
+texture = ExtResource("28")
+offset = Vector2(0, -224)
+
+[node name="bench_wood_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(619, 339)
+centered = false
+texture = ExtResource("29")
+offset = Vector2(0, -23)
+
+[node name="bench_wood_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1355, 339)
+centered = false
+texture = ExtResource("29")
+offset = Vector2(0, -23)
+
+[node name="potted_flower_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(945, 352)
+centered = false
+texture = ExtResource("30")
+offset = Vector2(0, -28)
+
+[node name="potted_flower_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1085, 352)
+centered = false
+texture = ExtResource("30")
+offset = Vector2(0, -28)
+
+[node name="barrel_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(490, 352)
+centered = false
+texture = ExtResource("31")
+offset = Vector2(0, -24)
+
+[node name="pedestal_cyan_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1638, 352)
+centered = false
+texture = ExtResource("32")
+offset = Vector2(0, -51)
+
+[node name="pedestal_violet_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1696, 352)
+centered = false
+texture = ExtResource("33")
+offset = Vector2(0, -51)
+
+[node name="crate_1_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(604, 358)
+centered = false
+texture = ExtResource("34")
+offset = Vector2(0, -20)
+
+[node name="lantern_post_9" type="Sprite2D" parent="Sorted"]
+position = Vector2(890, 361)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_10" type="Sprite2D" parent="Sorted"]
+position = Vector2(1146, 361)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="crate_0_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(457, 361)
+centered = false
+texture = ExtResource("35")
+offset = Vector2(0, -19)
+
+[node name="case_relic_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1474, 361)
+centered = false
+texture = ExtResource("36")
+offset = Vector2(0, -35)
+
+[node name="case_gem_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1838, 361)
+centered = false
+texture = ExtResource("37")
+offset = Vector2(0, -35)
+
+[node name="crystal_cyan_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1419, 361)
+centered = false
+texture = ExtResource("38")
+offset = Vector2(0, -27)
+
+[node name="crystal_violet_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1924, 361)
+centered = false
+texture = ExtResource("39")
+offset = Vector2(0, -27)
+
+[node name="planter_a_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(783, 364)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -37)
+
+[node name="planter_a_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(1231, 364)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -37)
+
+[node name="sack_brown_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(581, 364)
+centered = false
+texture = ExtResource("41")
+offset = Vector2(0, -16)
+
+[node name="lantern_post_11" type="Sprite2D" parent="Sorted"]
+position = Vector2(403, 368)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_12" type="Sprite2D" parent="Sorted"]
+position = Vector2(102, 368)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="counter_auction_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(976, 377)
+centered = false
+texture = ExtResource("42")
+offset = Vector2(0, -29)
+
+[node name="counter_bank_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(208, 377)
+centered = false
+texture = ExtResource("43")
+offset = Vector2(0, -29)
+
+[node name="guard_post_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(134, 377)
+centered = false
+texture = ExtResource("44")
+offset = Vector2(0, -68)
+
+[node name="guard_post_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(326, 377)
+centered = false
+texture = ExtResource("44")
+offset = Vector2(0, -68)
+
+[node name="counter_storage_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(504, 377)
+centered = false
+texture = ExtResource("45")
+offset = Vector2(0, -29)
+
+[node name="counter_relic_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1531, 377)
+centered = false
+texture = ExtResource("46")
+offset = Vector2(0, -29)
+
+[node name="counter_rare_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1749, 377)
+centered = false
+texture = ExtResource("47")
+offset = Vector2(0, -29)
+
+[node name="lantern_post_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(944, 467)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1091, 467)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_29" type="Sprite2D" parent="Sorted"]
+position = Vector2(186, 473)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_30" type="Sprite2D" parent="Sorted"]
+position = Vector2(378, 473)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_31" type="Sprite2D" parent="Sorted"]
+position = Vector2(538, 473)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_32" type="Sprite2D" parent="Sorted"]
+position = Vector2(1434, 473)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_33" type="Sprite2D" parent="Sorted"]
+position = Vector2(1626, 473)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_34" type="Sprite2D" parent="Sorted"]
+position = Vector2(1818, 473)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="barrel_a_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(247, 473)
+centered = false
+texture = ExtResource("31")
+offset = Vector2(0, -23)
+
+[node name="crate_1_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1494, 473)
+centered = false
+texture = ExtResource("34")
+offset = Vector2(0, -19)
+
+[node name="potted_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1719, 473)
+centered = false
+texture = ExtResource("48")
+offset = Vector2(0, -27)
+
+[node name="potted_a_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(119, 473)
+centered = false
+texture = ExtResource("48")
+offset = Vector2(0, -27)
+
+[node name="well_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1214, 492)
+centered = false
+texture = ExtResource("49")
+offset = Vector2(0, -52)
+
+[node name="bush_flower_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(708, 505)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="bush_flower_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1309, 505)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="lantern_post_35" type="Sprite2D" parent="Sorted"]
+position = Vector2(666, 560)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_37" type="Sprite2D" parent="Sorted"]
+position = Vector2(1370, 560)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="tree_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(750, 563)
+centered = false
+texture = ExtResource("51")
+offset = Vector2(0, -74)
+
+[node name="tree_a_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1236, 563)
+centered = false
+texture = ExtResource("51")
+offset = Vector2(0, -74)
+
+[node name="bush_a_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(1938, 576)
+centered = false
+texture = ExtResource("23")
+offset = Vector2(0, -22)
+
+[node name="bush_a_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(79, 592)
+centered = false
+texture = ExtResource("23")
+offset = Vector2(0, -22)
+
+[node name="bench_stone_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(833, 609)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -23)
+
+[node name="bench_stone_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1173, 609)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -23)
+
+[node name="shelf_scrolls_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1484, 627)
+centered = false
+texture = ExtResource("53")
+offset = Vector2(0, -45)
+
+[node name="planter_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(709, 633)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -37)
+
+[node name="planter_a_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1305, 633)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -37)
+
+[node name="b_weapon" type="Sprite2D" parent="Sorted"]
+position = Vector2(128, 640)
+centered = false
+texture = ExtResource("54")
+offset = Vector2(0, -160)
+
+[node name="b_armor" type="Sprite2D" parent="Sorted"]
+position = Vector2(384, 640)
+centered = false
+texture = ExtResource("55")
+offset = Vector2(0, -160)
+
+[node name="b_enchant" type="Sprite2D" parent="Sorted"]
+position = Vector2(1440, 640)
+centered = false
+texture = ExtResource("56")
+offset = Vector2(0, -160)
+
+[node name="b_special" type="Sprite2D" parent="Sorted"]
+position = Vector2(1728, 640)
+centered = false
+texture = ExtResource("57")
+offset = Vector2(0, -160)
+
+[node name="crystal_green_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1419, 652)
+centered = false
+texture = ExtResource("58")
+offset = Vector2(0, -27)
+
+[node name="flowerbed_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(864, 656)
+centered = false
+texture = ExtResource("59")
+offset = Vector2(0, -36)
+
+[node name="flowerbed_c_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1120, 656)
+centered = false
+texture = ExtResource("60")
+offset = Vector2(0, -36)
+
+[node name="lantern_ground_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(362, 656)
+centered = false
+texture = ExtResource("61")
+offset = Vector2(0, -22)
+
+[node name="barrel_a_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(97, 659)
+centered = false
+texture = ExtResource("31")
+offset = Vector2(0, -24)
+
+[node name="crystal_cyan_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1713, 659)
+centered = false
+texture = ExtResource("38")
+offset = Vector2(0, -28)
+
+[node name="crate_ore_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1744, 665)
+centered = false
+texture = ExtResource("62")
+offset = Vector2(0, -19)
+
+[node name="barrel_b_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1898, 665)
+centered = false
+texture = ExtResource("63")
+offset = Vector2(0, -23)
+
+[node name="rack_shield_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(582, 672)
+centered = false
+texture = ExtResource("64")
+offset = Vector2(0, -36)
+
+[node name="mannequin_a_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(397, 678)
+centered = false
+texture = ExtResource("65")
+offset = Vector2(0, -55)
+
+[node name="mannequin_b_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(569, 678)
+centered = false
+texture = ExtResource("66")
+offset = Vector2(0, -55)
+
+[node name="pedestal_cyan_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1453, 678)
+centered = false
+texture = ExtResource("32")
+offset = Vector2(0, -51)
+
+[node name="pedestal_violet_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1661, 678)
+centered = false
+texture = ExtResource("33")
+offset = Vector2(0, -51)
+
+[node name="rack_sword_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(121, 681)
+centered = false
+texture = ExtResource("67")
+offset = Vector2(0, -36)
+
+[node name="rack_spear_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(307, 681)
+centered = false
+texture = ExtResource("68")
+offset = Vector2(0, -40)
+
+[node name="lantern_post_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(736, 684)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="lantern_post_7" type="Sprite2D" parent="Sorted"]
+position = Vector2(1299, 684)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -50)
+
+[node name="sack_cream_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1880, 684)
+centered = false
+texture = ExtResource("69")
+offset = Vector2(0, -16)
+
+[node name="basket_herb_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1769, 688)
+centered = false
+texture = ExtResource("70")
+offset = Vector2(0, -14)
+
+[node name="banner_red_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(923, 691)
+centered = false
+texture = ExtResource("71")
+offset = Vector2(0, -69)
+
+[node name="banner_green_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1102, 691)
+centered = false
+texture = ExtResource("72")
+offset = Vector2(0, -69)
+
+[node name="counter_weapon_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(200, 697)
+centered = false
+texture = ExtResource("73")
+offset = Vector2(0, -29)
+
+[node name="counter_armor_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(456, 697)
+centered = false
+texture = ExtResource("74")
+offset = Vector2(0, -29)
+
+[node name="counter_enchant_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1528, 697)
+centered = false
+texture = ExtResource("75")
+offset = Vector2(0, -29)
+
+[node name="counter_special_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1784, 697)
+centered = false
+texture = ExtResource("76")
+offset = Vector2(0, -29)
+
+[node name="bush_flower_11" type="Sprite2D" parent="Sorted"]
+position = Vector2(1936, 768)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -24)
+
+[node name="bush_a_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(79, 784)
+centered = false
+texture = ExtResource("23")
+offset = Vector2(0, -22)
+
+[node name="fountain_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(954, 840)
+centered = false
+texture = ExtResource("77")
+offset = Vector2(0, -150)
+
+[node name="Water" type="AnimatedSprite2D" parent="Sorted/fountain_1"]
+position = Vector2(0, -150)
+centered = false
+sprite_frames = SubResource("sub_3")
+autoplay = "default"
+
+[node name="flowerbed_b_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1584, 851)
+centered = false
+texture = ExtResource("78")
+offset = Vector2(0, -36)
+
+[node name="lantern_post_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(736, 864)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_8" type="Sprite2D" parent="Sorted"]
+position = Vector2(1299, 864)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="crate_ore_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(425, 873)
+centered = false
+texture = ExtResource("62")
+offset = Vector2(0, -19)
+
+[node name="barrel_a_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(599, 876)
+centered = false
+texture = ExtResource("31")
+offset = Vector2(0, -23)
+
+[node name="potted_flower_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1841, 883)
+centered = false
+texture = ExtResource("30")
+offset = Vector2(0, -28)
+
+[node name="potted_flower_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1450, 902)
+centered = false
+texture = ExtResource("30")
+offset = Vector2(0, -28)
+
+[node name="banner_green_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(923, 908)
+centered = false
+texture = ExtResource("72")
+offset = Vector2(0, -68)
+
+[node name="banner_red_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1102, 908)
+centered = false
+texture = ExtResource("71")
+offset = Vector2(0, -68)
+
+[node name="lantern_post_36" type="Sprite2D" parent="Sorted"]
+position = Vector2(666, 912)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_38" type="Sprite2D" parent="Sorted"]
+position = Vector2(1370, 912)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="barrel_b_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(417, 915)
+centered = false
+texture = ExtResource("63")
+offset = Vector2(0, -24)
+
+[node name="flowerbed_a_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(864, 918)
+centered = false
+texture = ExtResource("59")
+offset = Vector2(0, -36)
+
+[node name="flowerbed_c_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1120, 918)
+centered = false
+texture = ExtResource("60")
+offset = Vector2(0, -36)
+
+[node name="planter_a_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(709, 928)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -38)
+
+[node name="planter_a_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1305, 928)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -38)
+
+[node name="tool_rack_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(567, 928)
+centered = false
+texture = ExtResource("79")
+offset = Vector2(0, -38)
+
+[node name="tree_b_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(66, 928)
+centered = false
+texture = ExtResource("22")
+offset = Vector2(0, -65)
+
+[node name="furnace_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(450, 940)
+centered = false
+texture = ExtResource("80")
+offset = Vector2(0, -73)
+
+[node name="bench_stone_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1173, 948)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -22)
+
+[node name="bench_stone_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(833, 948)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -22)
+
+[node name="tree_a_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1870, 953)
+centered = false
+texture = ExtResource("51")
+offset = Vector2(0, -73)
+
+[node name="umbrella_red_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1505, 960)
+centered = false
+texture = ExtResource("81")
+offset = Vector2(0, -86)
+
+[node name="umbrella_green_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1626, 960)
+centered = false
+texture = ExtResource("82")
+offset = Vector2(0, -86)
+
+[node name="umbrella_blue_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1748, 960)
+centered = false
+texture = ExtResource("83")
+offset = Vector2(0, -86)
+
+[node name="chair_wood_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1497, 963)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -26)
+
+[node name="chair_wood_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1570, 963)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -26)
+
+[node name="chair_wood_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1618, 963)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -26)
+
+[node name="chair_wood_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1692, 963)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -26)
+
+[node name="chair_wood_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(1740, 963)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -26)
+
+[node name="chair_wood_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(1813, 963)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -26)
+
+[node name="b_blacksmith" type="Sprite2D" parent="Sorted"]
+position = Vector2(128, 992)
+centered = false
+texture = ExtResource("85")
+offset = Vector2(0, -160)
+
+[node name="tree_d_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(754, 992)
+centered = false
+texture = ExtResource("86")
+offset = Vector2(0, -67)
+
+[node name="tree_d_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1240, 992)
+centered = false
+texture = ExtResource("86")
+offset = Vector2(0, -67)
+
+[node name="tree_b_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1928, 992)
+centered = false
+texture = ExtResource("22")
+offset = Vector2(0, -65)
+
+[node name="anvil_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(394, 998)
+centered = false
+texture = ExtResource("87")
+offset = Vector2(0, -33)
+
+[node name="sign_post_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(904, 998)
+centered = false
+texture = ExtResource("88")
+offset = Vector2(0, -50)
+
+[node name="trough_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(554, 1004)
+centered = false
+texture = ExtResource("89")
+offset = Vector2(0, -19)
+
+[node name="anvil_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(157, 1030)
+centered = false
+texture = ExtResource("87")
+offset = Vector2(0, -33)
+
+[node name="bush_flower_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(708, 1036)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="bush_flower_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1309, 1036)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="table_round_wood_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1491, 1046)
+centered = false
+texture = ExtResource("90")
+offset = Vector2(0, -32)
+
+[node name="table_round_wood_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1613, 1046)
+centered = false
+texture = ExtResource("90")
+offset = Vector2(0, -32)
+
+[node name="table_round_wood_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1735, 1046)
+centered = false
+texture = ExtResource("90")
+offset = Vector2(0, -32)
+
+[node name="counter_blacksmith_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(240, 1049)
+centered = false
+texture = ExtResource("91")
+offset = Vector2(0, -29)
+
+[node name="chair_wood_7" type="Sprite2D" parent="Sorted"]
+position = Vector2(1469, 1052)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -25)
+
+[node name="chair_wood_8" type="Sprite2D" parent="Sorted"]
+position = Vector2(1533, 1052)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -25)
+
+[node name="chair_wood_9" type="Sprite2D" parent="Sorted"]
+position = Vector2(1591, 1052)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -25)
+
+[node name="chair_wood_10" type="Sprite2D" parent="Sorted"]
+position = Vector2(1655, 1052)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -25)
+
+[node name="chair_wood_11" type="Sprite2D" parent="Sorted"]
+position = Vector2(1713, 1052)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -25)
+
+[node name="chair_wood_12" type="Sprite2D" parent="Sorted"]
+position = Vector2(1777, 1052)
+centered = false
+texture = ExtResource("84")
+offset = Vector2(0, -25)
+
+[node name="lantern_post_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(944, 1078)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1091, 1078)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="bush_flower_7" type="Sprite2D" parent="Sorted"]
+position = Vector2(1482, 1081)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="bush_flower_8" type="Sprite2D" parent="Sorted"]
+position = Vector2(1840, 1081)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="bush_flower_9" type="Sprite2D" parent="Sorted"]
+position = Vector2(714, 1094)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -24)
+
+[node name="bush_flower_10" type="Sprite2D" parent="Sorted"]
+position = Vector2(1303, 1094)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -24)
+
+[node name="tree_d_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1400, 1100)
+centered = false
+texture = ExtResource("86")
+offset = Vector2(0, -66)
+
+[node name="banner_green_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(916, 1107)
+centered = false
+texture = ExtResource("72")
+offset = Vector2(0, -69)
+
+[node name="banner_red_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1108, 1107)
+centered = false
+texture = ExtResource("71")
+offset = Vector2(0, -69)
+
+[node name="lantern_post_23" type="Sprite2D" parent="Sorted"]
+position = Vector2(1594, 1107)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_24" type="Sprite2D" parent="Sorted"]
+position = Vector2(1658, 1107)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="stall_food_back_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1718, 1120)
+centered = false
+texture = ExtResource("92")
+offset = Vector2(0, -50)
+
+[node name="stall_bread_back_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1469, 1126)
+centered = false
+texture = ExtResource("93")
+offset = Vector2(0, -50)
+
+[node name="tree_b_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1877, 1126)
+centered = false
+texture = ExtResource("22")
+offset = Vector2(0, -65)
+
+[node name="lantern_post_39" type="Sprite2D" parent="Sorted"]
+position = Vector2(186, 1126)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_40" type="Sprite2D" parent="Sorted"]
+position = Vector2(378, 1126)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_41" type="Sprite2D" parent="Sorted"]
+position = Vector2(1434, 1126)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_42" type="Sprite2D" parent="Sorted"]
+position = Vector2(1786, 1126)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_17" type="Sprite2D" parent="Sorted"]
+position = Vector2(96, 1136)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_18" type="Sprite2D" parent="Sorted"]
+position = Vector2(608, 1136)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="sign_post_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1205, 1152)
+centered = false
+texture = ExtResource("88")
+offset = Vector2(0, -50)
+
+[node name="stall_food_counter_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1718, 1158)
+centered = false
+texture = ExtResource("94")
+offset = Vector2(0, -30)
+
+[node name="reg_desk_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(801, 1164)
+centered = false
+texture = ExtResource("95")
+offset = Vector2(0, -37)
+
+[node name="market_board_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(719, 1164)
+centered = false
+texture = ExtResource("96")
+offset = Vector2(0, -59)
+
+[node name="notice_board_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1283, 1164)
+centered = false
+texture = ExtResource("97")
+offset = Vector2(0, -49)
+
+[node name="stall_bread_counter_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1469, 1164)
+centered = false
+texture = ExtResource("98")
+offset = Vector2(0, -30)
+
+[node name="sack_cream_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(344, 1171)
+centered = false
+texture = ExtResource("69")
+offset = Vector2(0, -17)
+
+[node name="auction_board_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1170, 1171)
+centered = false
+texture = ExtResource("99")
+offset = Vector2(0, -71)
+
+[node name="crate_fruit_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(83, 1184)
+centered = false
+texture = ExtResource("100")
+offset = Vector2(0, -20)
+
+[node name="lantern_post_19" type="Sprite2D" parent="Sorted"]
+position = Vector2(928, 1184)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_20" type="Sprite2D" parent="Sorted"]
+position = Vector2(1107, 1184)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="umbrella_red_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(570, 1196)
+centered = false
+texture = ExtResource("81")
+offset = Vector2(0, -85)
+
+[node name="bush_flower_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(1860, 1196)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -23)
+
+[node name="bench_stone_8" type="Sprite2D" parent="Sorted"]
+position = Vector2(901, 1196)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -22)
+
+[node name="bench_stone_9" type="Sprite2D" parent="Sorted"]
+position = Vector2(1105, 1196)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -22)
+
+[node name="stall_fruit_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(112, 1197)
+centered = false
+texture = ExtResource("101")
+offset = Vector2(0, -50)
+
+[node name="stall_veg_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(230, 1197)
+centered = false
+texture = ExtResource("102")
+offset = Vector2(0, -50)
+
+[node name="stall_bread_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(349, 1197)
+centered = false
+texture = ExtResource("93")
+offset = Vector2(0, -50)
+
+[node name="stall_herb_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(467, 1197)
+centered = false
+texture = ExtResource("103")
+offset = Vector2(0, -50)
+
+[node name="bush_flower_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(1680, 1203)
+centered = false
+texture = ExtResource("50")
+offset = Vector2(0, -24)
+
+[node name="lantern_post_27" type="Sprite2D" parent="Sorted"]
+position = Vector2(915, 1222)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_28" type="Sprite2D" parent="Sorted"]
+position = Vector2(1120, 1222)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="stall_fruit_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(112, 1235)
+centered = false
+texture = ExtResource("104")
+offset = Vector2(0, -30)
+
+[node name="stall_veg_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(230, 1235)
+centered = false
+texture = ExtResource("105")
+offset = Vector2(0, -30)
+
+[node name="stall_bread_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(349, 1235)
+centered = false
+texture = ExtResource("98")
+offset = Vector2(0, -30)
+
+[node name="stall_herb_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(467, 1235)
+centered = false
+texture = ExtResource("106")
+offset = Vector2(0, -30)
+
+[node name="platform_trade_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(776, 1254)
+centered = false
+texture = ExtResource("107")
+offset = Vector2(0, -60)
+
+[node name="platform_trade_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1160, 1254)
+centered = false
+texture = ExtResource("107")
+offset = Vector2(0, -60)
+
+[node name="counter_trade_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(792, 1256)
+centered = false
+texture = ExtResource("108")
+offset = Vector2(0, -51)
+
+[node name="counter_trade_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1176, 1256)
+centered = false
+texture = ExtResource("108")
+offset = Vector2(0, -51)
+
+[node name="basket_apple_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(89, 1260)
+centered = false
+texture = ExtResource("109")
+offset = Vector2(0, -13)
+
+[node name="bench_stone_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(1425, 1280)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -23)
+
+[node name="bench_stone_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(1541, 1280)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -23)
+
+[node name="lantern_ground_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1901, 1280)
+centered = false
+texture = ExtResource("61")
+offset = Vector2(0, -22)
+
+[node name="bench_wood_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(894, 1286)
+centered = false
+texture = ExtResource("29")
+offset = Vector2(0, -23)
+
+[node name="bench_wood_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1112, 1286)
+centered = false
+texture = ExtResource("29")
+offset = Vector2(0, -23)
+
+[node name="lantern_ground_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(1677, 1292)
+centered = false
+texture = ExtResource("61")
+offset = Vector2(0, -21)
+
+[node name="barrel_a_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(612, 1299)
+centered = false
+texture = ExtResource("31")
+offset = Vector2(0, -24)
+
+[node name="crate_veg_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(444, 1299)
+centered = false
+texture = ExtResource("110")
+offset = Vector2(0, -20)
+
+[node name="basket_orange_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(278, 1305)
+centered = false
+texture = ExtResource("111")
+offset = Vector2(0, -13)
+
+[node name="umbrella_blue_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(695, 1305)
+centered = false
+texture = ExtResource("83")
+offset = Vector2(0, -85)
+
+[node name="umbrella_red_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1278, 1305)
+centered = false
+texture = ExtResource("81")
+offset = Vector2(0, -85)
+
+[node name="lantern_post_15" type="Sprite2D" parent="Sorted"]
+position = Vector2(218, 1312)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_16" type="Sprite2D" parent="Sorted"]
+position = Vector2(474, 1312)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="small_fountain_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1473, 1324)
+centered = false
+texture = ExtResource("112")
+offset = Vector2(0, -58)
+
+[node name="cart_apple_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(92, 1337)
+centered = false
+texture = ExtResource("113")
+offset = Vector2(0, -37)
+
+[node name="stall_potion_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(163, 1344)
+centered = false
+texture = ExtResource("114")
+offset = Vector2(0, -50)
+
+[node name="stall_food_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(278, 1344)
+centered = false
+texture = ExtResource("92")
+offset = Vector2(0, -50)
+
+[node name="stall_material_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(394, 1344)
+centered = false
+texture = ExtResource("115")
+offset = Vector2(0, -50)
+
+[node name="stall_general_wide_back_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(515, 1344)
+centered = false
+texture = ExtResource("116")
+offset = Vector2(0, -50)
+
+[node name="platform_trade_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(776, 1350)
+centered = false
+texture = ExtResource("107")
+offset = Vector2(0, -60)
+
+[node name="platform_trade_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1160, 1350)
+centered = false
+texture = ExtResource("107")
+offset = Vector2(0, -60)
+
+[node name="counter_trade_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(792, 1352)
+centered = false
+texture = ExtResource("108")
+offset = Vector2(0, -51)
+
+[node name="counter_trade_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1176, 1352)
+centered = false
+texture = ExtResource("108")
+offset = Vector2(0, -51)
+
+[node name="stall_potion_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(163, 1382)
+centered = false
+texture = ExtResource("117")
+offset = Vector2(0, -30)
+
+[node name="stall_food_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(278, 1382)
+centered = false
+texture = ExtResource("94")
+offset = Vector2(0, -30)
+
+[node name="stall_material_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(394, 1382)
+centered = false
+texture = ExtResource("118")
+offset = Vector2(0, -30)
+
+[node name="stall_general_wide_counter_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(515, 1382)
+centered = false
+texture = ExtResource("119")
+offset = Vector2(0, -30)
+
+[node name="lantern_post_21" type="Sprite2D" parent="Sorted"]
+position = Vector2(928, 1395)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_22" type="Sprite2D" parent="Sorted"]
+position = Vector2(1107, 1395)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="bush_a_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1714, 1395)
+centered = false
+texture = ExtResource("23")
+offset = Vector2(0, -22)
+
+[node name="bench_stone_7" type="Sprite2D" parent="Sorted"]
+position = Vector2(1483, 1401)
+centered = false
+texture = ExtResource("52")
+offset = Vector2(0, -22)
+
+[node name="planter_a_7" type="Sprite2D" parent="Sorted"]
+position = Vector2(1301, 1408)
+centered = false
+texture = ExtResource("40")
+offset = Vector2(0, -38)
+
+[node name="tree_c_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1827, 1420)
+centered = false
+texture = ExtResource("120")
+offset = Vector2(0, -97)
+
+[node name="lantern_post_25" type="Sprite2D" parent="Sorted"]
+position = Vector2(1594, 1427)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="lantern_post_26" type="Sprite2D" parent="Sorted"]
+position = Vector2(1658, 1427)
+centered = false
+texture = ExtResource("24")
+offset = Vector2(0, -51)
+
+[node name="guard_post_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(723, 1427)
+centered = false
+texture = ExtResource("44")
+offset = Vector2(0, -69)
+
+[node name="guard_post_4" type="Sprite2D" parent="Sorted"]
+position = Vector2(1273, 1427)
+centered = false
+texture = ExtResource("44")
+offset = Vector2(0, -69)
+
+[node name="flowerbed_c_3" type="Sprite2D" parent="Sorted"]
+position = Vector2(1773, 1433)
+centered = false
+texture = ExtResource("60")
+offset = Vector2(0, -35)
+
+[node name="well_2" type="Sprite2D" parent="Sorted"]
+position = Vector2(711, 1433)
+centered = false
+texture = ExtResource("49")
+offset = Vector2(0, -52)
+
+[node name="flowerbed_b_1" type="Sprite2D" parent="Sorted"]
+position = Vector2(1392, 1440)
+centered = false
+texture = ExtResource("78")
+offset = Vector2(0, -36)
+
+[node name="potted_flower_5" type="Sprite2D" parent="Sorted"]
+position = Vector2(983, 1446)
+centered = false
+texture = ExtResource("30")
+offset = Vector2(0, -28)
+
+[node name="potted_flower_6" type="Sprite2D" parent="Sorted"]
+position = Vector2(1047, 1446)
+centered = false
+texture = ExtResource("30")
+offset = Vector2(0, -28)
+
+[node name="gate" type="Sprite2D" parent="Sorted"]
+position = Vector2(800, 1536)
+centered = false
+texture = ExtResource("121")
+offset = Vector2(0, -160)
+
+[node name="Interactions" type="Node2D" parent="."]
+
+[node name="NPC_auction_clerk" type="Area2D" parent="Interactions"]
+position = Vector2(1024.0, 406.40000000000003)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "auction_clerk"
+display_name = "Auction House Clerk"
+service = "auction"
+npc_position = Vector2(1024.0, 348.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_auction_clerk"]
+shape = SubResource("sub_4")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_auction_clerk"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_bank_keeper" type="Area2D" parent="Interactions"]
+position = Vector2(256.0, 406.40000000000003)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "bank_keeper"
+display_name = "Bank Keeper"
+service = "bank"
+npc_position = Vector2(256.0, 348.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_bank_keeper"]
+shape = SubResource("sub_5")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_bank_keeper"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_storage_keeper" type="Area2D" parent="Interactions"]
+position = Vector2(544.0, 406.40000000000003)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "storage_keeper"
+display_name = "Storage Keeper"
+service = "storage"
+npc_position = Vector2(544.0, 348.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_storage_keeper"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_storage_keeper"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_relic_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(1571.2, 406.40000000000003)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "relic_merchant"
+display_name = "Relic Merchant"
+service = "relics"
+npc_position = Vector2(1571.2, 348.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_relic_merchant"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_relic_merchant"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_rare_equipment_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(1788.8, 406.40000000000003)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "rare_equipment_merchant"
+display_name = "Rare Equipment Merchant"
+service = "rare_equipment"
+npc_position = Vector2(1788.8, 348.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_rare_equipment_merchant"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_rare_equipment_merchant"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_weapon_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(240.0, 726.4)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "weapon_merchant"
+display_name = "Weapon Merchant"
+service = "weapons"
+npc_position = Vector2(240.0, 668.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_weapon_merchant"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_weapon_merchant"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_armor_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(496.0, 726.4)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "armor_merchant"
+display_name = "Armor Merchant"
+service = "armor"
+npc_position = Vector2(496.0, 668.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_armor_merchant"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_armor_merchant"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_enchantment_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(1568.0, 726.4)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "enchantment_merchant"
+display_name = "Enchantment Merchant"
+service = "enchant"
+npc_position = Vector2(1568.0, 668.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_enchantment_merchant"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_enchantment_merchant"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_special_item_trader" type="Area2D" parent="Interactions"]
+position = Vector2(1824.0, 726.4)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "special_item_trader"
+display_name = "Special Item Trader"
+service = "special"
+npc_position = Vector2(1824.0, 668.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_special_item_trader"]
+shape = SubResource("sub_6")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_special_item_trader"]
+position = Vector2(0.0, -57.60000000000002)
+
+[node name="NPC_blacksmith" type="Area2D" parent="Interactions"]
+position = Vector2(272.0, 1078.3999999999999)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "blacksmith"
+display_name = "Blacksmith"
+service = "smithing"
+npc_position = Vector2(272.0, 1020.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_blacksmith"]
+shape = SubResource("sub_7")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_blacksmith"]
+position = Vector2(0.0, -57.59999999999991)
+
+[node name="NPC_potion_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(211.2, 1404.8)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "potion_merchant"
+display_name = "Potion Merchant"
+service = "potions"
+npc_position = Vector2(211.2, 1357.44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_potion_merchant"]
+shape = SubResource("sub_8")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_potion_merchant"]
+position = Vector2(0.0, -47.3599999999999)
+
+[node name="NPC_material_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(441.6, 1404.8)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "material_merchant"
+display_name = "Material Merchant"
+service = "materials"
+npc_position = Vector2(441.6, 1357.44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_material_merchant"]
+shape = SubResource("sub_8")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_material_merchant"]
+position = Vector2(0.0, -47.3599999999999)
+
+[node name="NPC_general_goods_merchant" type="Area2D" parent="Interactions"]
+position = Vector2(579.2, 1404.8)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "general_goods_merchant"
+display_name = "General Goods Merchant"
+service = "general_goods"
+npc_position = Vector2(579.2, 1357.44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_general_goods_merchant"]
+shape = SubResource("sub_9")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_general_goods_merchant"]
+position = Vector2(0.0, -47.3599999999999)
+
+[node name="NPC_trade_booth_13" type="Area2D" parent="Interactions"]
+position = Vector2(832.0, 1273.6000000000001)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "trade_booth_13"
+display_name = "Trading Counter"
+service = "player_trade"
+npc_position = Vector2(832.0, 1206.4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_trade_booth_13"]
+shape = SubResource("sub_10")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_trade_booth_13"]
+position = Vector2(0.0, -67.20000000000005)
+
+[node name="NPC_trade_booth_14" type="Area2D" parent="Interactions"]
+position = Vector2(1216.0, 1273.6000000000001)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "trade_booth_14"
+display_name = "Trading Counter"
+service = "player_trade"
+npc_position = Vector2(1216.0, 1206.4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_trade_booth_14"]
+shape = SubResource("sub_10")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_trade_booth_14"]
+position = Vector2(0.0, -67.20000000000005)
+
+[node name="NPC_trade_booth_15" type="Area2D" parent="Interactions"]
+position = Vector2(832.0, 1369.6000000000001)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "trade_booth_15"
+display_name = "Trading Counter"
+service = "player_trade"
+npc_position = Vector2(832.0, 1302.4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_trade_booth_15"]
+shape = SubResource("sub_10")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_trade_booth_15"]
+position = Vector2(0.0, -67.20000000000005)
+
+[node name="NPC_trade_booth_16" type="Area2D" parent="Interactions"]
+position = Vector2(1216.0, 1369.6000000000001)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "trade_booth_16"
+display_name = "Trading Counter"
+service = "player_trade"
+npc_position = Vector2(1216.0, 1302.4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_trade_booth_16"]
+shape = SubResource("sub_10")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_trade_booth_16"]
+position = Vector2(0.0, -67.20000000000005)
+
+[node name="NPC_trade_registrar" type="Area2D" parent="Interactions"]
+position = Vector2(848.0, 1190.4)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2")
+npc_id = "trade_registrar"
+display_name = "Merchant Registration"
+service = "registration"
+npc_position = Vector2(844.8, 1139.2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/NPC_trade_registrar"]
+shape = SubResource("sub_11")
+
+[node name="NpcSpot" type="Marker2D" parent="Interactions/NPC_trade_registrar"]
+position = Vector2(-3.2000000000000455, -51.200000000000045)
+
+[node name="Collision" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="c0" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1024.0, 32.0)
+shape = SubResource("sub_12")
+
+[node name="c1" type="CollisionShape2D" parent="Collision"]
+position = Vector2(400.0, 1504.0)
+shape = SubResource("sub_13")
+
+[node name="c2" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1648.0, 1504.0)
+shape = SubResource("sub_13")
+
+[node name="c3" type="CollisionShape2D" parent="Collision"]
+position = Vector2(32.0, 768.0)
+shape = SubResource("sub_14")
+
+[node name="c4" type="CollisionShape2D" parent="Collision"]
+position = Vector2(2016.0, 768.0)
+shape = SubResource("sub_14")
+
+[node name="c5" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1024.0, 1556.0)
+shape = SubResource("sub_15")
+
+[node name="c6" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1024.0, 192.0)
+shape = SubResource("sub_16")
+
+[node name="c7" type="CollisionShape2D" parent="Collision"]
+position = Vector2(256.0, 208.0)
+shape = SubResource("sub_17")
+
+[node name="c8" type="CollisionShape2D" parent="Collision"]
+position = Vector2(544.0, 224.0)
+shape = SubResource("sub_18")
+
+[node name="c9" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1680.0, 208.0)
+shape = SubResource("sub_19")
+
+[node name="c10" type="CollisionShape2D" parent="Collision"]
+position = Vector2(240.0, 560.0)
+shape = SubResource("sub_20")
+
+[node name="c11" type="CollisionShape2D" parent="Collision"]
+position = Vector2(496.0, 560.0)
+shape = SubResource("sub_20")
+
+[node name="c12" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1568.0, 560.0)
+shape = SubResource("sub_21")
+
+[node name="c13" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1824.0, 560.0)
+shape = SubResource("sub_22")
+
+[node name="c14" type="CollisionShape2D" parent="Collision"]
+position = Vector2(272.0, 912.0)
+shape = SubResource("sub_23")
+
+[node name="c15" type="CollisionShape2D" parent="Collision"]
+position = Vector2(880.0, 1456.0)
+shape = SubResource("sub_24")
+
+[node name="c16" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1168.0, 1456.0)
+shape = SubResource("sub_24")
+
+[node name="c17" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1024.0, 774.0)
+shape = SubResource("sub_25")
+
+[node name="c18" type="CollisionShape2D" parent="Collision"]
+position = Vector2(896.0, 644.0)
+shape = SubResource("sub_26")
+
+[node name="c19" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1152.0, 644.0)
+shape = SubResource("sub_26")
+
+[node name="c20" type="CollisionShape2D" parent="Collision"]
+position = Vector2(896.0, 906.0)
+shape = SubResource("sub_26")
+
+[node name="c21" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1152.0, 906.0)
+shape = SubResource("sub_26")
+
+[node name="c22" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1194.0, 944.0)
+shape = SubResource("sub_27")
+
+[node name="c23" type="CollisionShape2D" parent="Collision"]
+position = Vector2(854.0, 944.0)
+shape = SubResource("sub_27")
+
+[node name="c24" type="CollisionShape2D" parent="Collision"]
+position = Vector2(854.0, 604.0)
+shape = SubResource("sub_27")
+
+[node name="c25" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1194.0, 604.0)
+shape = SubResource("sub_27")
+
+[node name="c26" type="CollisionShape2D" parent="Collision"]
+position = Vector2(934.0, 688.0)
+shape = SubResource("sub_28")
+
+[node name="c27" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1114.0, 688.0)
+shape = SubResource("sub_28")
+
+[node name="c28" type="CollisionShape2D" parent="Collision"]
+position = Vector2(934.0, 906.0)
+shape = SubResource("sub_28")
+
+[node name="c29" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1114.0, 906.0)
+shape = SubResource("sub_28")
+
+[node name="c30" type="CollisionShape2D" parent="Collision"]
+position = Vector2(950.0, 464.0)
+shape = SubResource("sub_28")
+
+[node name="c31" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1098.0, 464.0)
+shape = SubResource("sub_28")
+
+[node name="c32" type="CollisionShape2D" parent="Collision"]
+position = Vector2(950.0, 1075.0)
+shape = SubResource("sub_28")
+
+[node name="c33" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1098.0, 1075.0)
+shape = SubResource("sub_28")
+
+[node name="c34" type="CollisionShape2D" parent="Collision"]
+position = Vector2(742.0, 682.0)
+shape = SubResource("sub_28")
+
+[node name="c35" type="CollisionShape2D" parent="Collision"]
+position = Vector2(742.0, 861.0)
+shape = SubResource("sub_28")
+
+[node name="c36" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1306.0, 682.0)
+shape = SubResource("sub_28")
+
+[node name="c37" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1306.0, 861.0)
+shape = SubResource("sub_28")
+
+[node name="c38" type="CollisionShape2D" parent="Collision"]
+position = Vector2(781.0, 559.0)
+shape = SubResource("sub_29")
+
+[node name="c39" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1267.0, 559.0)
+shape = SubResource("sub_29")
+
+[node name="c40" type="CollisionShape2D" parent="Collision"]
+position = Vector2(781.0, 988.0)
+shape = SubResource("sub_30")
+
+[node name="c41" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1267.0, 988.0)
+shape = SubResource("sub_30")
+
+[node name="c42" type="CollisionShape2D" parent="Collision"]
+position = Vector2(723.0, 502.0)
+shape = SubResource("sub_31")
+
+[node name="c43" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1325.0, 502.0)
+shape = SubResource("sub_31")
+
+[node name="c44" type="CollisionShape2D" parent="Collision"]
+position = Vector2(723.0, 1033.0)
+shape = SubResource("sub_31")
+
+[node name="c45" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1325.0, 1033.0)
+shape = SubResource("sub_31")
+
+[node name="c46" type="CollisionShape2D" parent="Collision"]
+position = Vector2(726.0, 627.0)
+shape = SubResource("sub_32")
+
+[node name="c47" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1322.0, 627.0)
+shape = SubResource("sub_32")
+
+[node name="c48" type="CollisionShape2D" parent="Collision"]
+position = Vector2(726.0, 921.0)
+shape = SubResource("sub_32")
+
+[node name="c49" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1322.0, 921.0)
+shape = SubResource("sub_32")
+
+[node name="c50" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1235.0, 484.0)
+shape = SubResource("sub_33")
+
+[node name="c51" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1024.0, 371.0)
+shape = SubResource("sub_34")
+
+[node name="c52" type="CollisionShape2D" parent="Collision"]
+position = Vector2(896.0, 359.0)
+shape = SubResource("sub_28")
+
+[node name="c53" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1152.0, 359.0)
+shape = SubResource("sub_28")
+
+[node name="c54" type="CollisionShape2D" parent="Collision"]
+position = Vector2(954.0, 348.0)
+shape = SubResource("sub_30")
+
+[node name="c55" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1094.0, 348.0)
+shape = SubResource("sub_30")
+
+[node name="c56" type="CollisionShape2D" parent="Collision"]
+position = Vector2(800.0, 358.0)
+shape = SubResource("sub_32")
+
+[node name="c57" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1248.0, 358.0)
+shape = SubResource("sub_32")
+
+[node name="c58" type="CollisionShape2D" parent="Collision"]
+position = Vector2(256.0, 371.0)
+shape = SubResource("sub_34")
+
+[node name="c59" type="CollisionShape2D" parent="Collision"]
+position = Vector2(160.0, 367.0)
+shape = SubResource("sub_35")
+
+[node name="c60" type="CollisionShape2D" parent="Collision"]
+position = Vector2(352.0, 367.0)
+shape = SubResource("sub_35")
+
+[node name="c61" type="CollisionShape2D" parent="Collision"]
+position = Vector2(410.0, 365.0)
+shape = SubResource("sub_28")
+
+[node name="c62" type="CollisionShape2D" parent="Collision"]
+position = Vector2(109.0, 365.0)
+shape = SubResource("sub_28")
+
+[node name="c63" type="CollisionShape2D" parent="Collision"]
+position = Vector2(544.0, 371.0)
+shape = SubResource("sub_36")
+
+[node name="c64" type="CollisionShape2D" parent="Collision"]
+position = Vector2(467.0, 356.0)
+shape = SubResource("sub_37")
+
+[node name="c65" type="CollisionShape2D" parent="Collision"]
+position = Vector2(499.0, 347.0)
+shape = SubResource("sub_38")
+
+[node name="c66" type="CollisionShape2D" parent="Collision"]
+position = Vector2(614.0, 352.0)
+shape = SubResource("sub_37")
+
+[node name="c67" type="CollisionShape2D" parent="Collision"]
+position = Vector2(589.0, 361.0)
+shape = SubResource("sub_30")
+
+[node name="c68" type="CollisionShape2D" parent="Collision"]
+position = Vector2(608.0, 278.0)
+shape = SubResource("sub_39")
+
+[node name="c69" type="CollisionShape2D" parent="Collision"]
+position = Vector2(432.0, 303.0)
+shape = SubResource("sub_39")
+
+[node name="c70" type="CollisionShape2D" parent="Collision"]
+position = Vector2(92.5, 204.0)
+shape = SubResource("sub_40")
+
+[node name="c71" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1571.0, 371.0)
+shape = SubResource("sub_36")
+
+[node name="c72" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1789.0, 371.0)
+shape = SubResource("sub_36")
+
+[node name="c73" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1498.0, 355.0)
+shape = SubResource("sub_41")
+
+[node name="c74" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1862.0, 355.0)
+shape = SubResource("sub_41")
+
+[node name="c75" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1651.0, 347.0)
+shape = SubResource("sub_42")
+
+[node name="c76" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1709.0, 347.0)
+shape = SubResource("sub_42")
+
+[node name="c77" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1421.0, 311.0)
+shape = SubResource("sub_28")
+
+[node name="c78" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1946.0, 311.0)
+shape = SubResource("sub_28")
+
+[node name="c79" type="CollisionShape2D" parent="Collision"]
+position = Vector2(240.0, 691.0)
+shape = SubResource("sub_36")
+
+[node name="c80" type="CollisionShape2D" parent="Collision"]
+position = Vector2(147.0, 676.0)
+shape = SubResource("sub_43")
+
+[node name="c81" type="CollisionShape2D" parent="Collision"]
+position = Vector2(333.0, 676.0)
+shape = SubResource("sub_43")
+
+[node name="c82" type="CollisionShape2D" parent="Collision"]
+position = Vector2(368.0, 653.0)
+shape = SubResource("sub_44")
+
+[node name="c83" type="CollisionShape2D" parent="Collision"]
+position = Vector2(106.0, 654.0)
+shape = SubResource("sub_38")
+
+[node name="c84" type="CollisionShape2D" parent="Collision"]
+position = Vector2(496.0, 691.0)
+shape = SubResource("sub_36")
+
+[node name="c85" type="CollisionShape2D" parent="Collision"]
+position = Vector2(410.0, 674.0)
+shape = SubResource("sub_45")
+
+[node name="c86" type="CollisionShape2D" parent="Collision"]
+position = Vector2(582.0, 674.0)
+shape = SubResource("sub_45")
+
+[node name="c87" type="CollisionShape2D" parent="Collision"]
+position = Vector2(608.0, 666.0)
+shape = SubResource("sub_43")
+
+[node name="c88" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1568.0, 691.0)
+shape = SubResource("sub_36")
+
+[node name="c89" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1466.0, 673.0)
+shape = SubResource("sub_42")
+
+[node name="c90" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1674.0, 673.0)
+shape = SubResource("sub_42")
+
+[node name="c91" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1504.0, 620.0)
+shape = SubResource("sub_46")
+
+[node name="c92" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1824.0, 691.0)
+shape = SubResource("sub_36")
+
+[node name="c93" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1754.0, 660.0)
+shape = SubResource("sub_37")
+
+[node name="c94" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1907.0, 661.0)
+shape = SubResource("sub_38")
+
+[node name="c95" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1888.0, 681.0)
+shape = SubResource("sub_30")
+
+[node name="c96" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1779.0, 684.0)
+shape = SubResource("sub_45")
+
+[node name="c97" type="CollisionShape2D" parent="Collision"]
+position = Vector2(272.0, 1043.0)
+shape = SubResource("sub_47")
+
+[node name="c98" type="CollisionShape2D" parent="Collision"]
+position = Vector2(173.0, 1024.0)
+shape = SubResource("sub_48")
+
+[node name="c99" type="CollisionShape2D" parent="Collision"]
+position = Vector2(480.0, 929.0)
+shape = SubResource("sub_49")
+
+[node name="c100" type="CollisionShape2D" parent="Collision"]
+position = Vector2(589.0, 923.0)
+shape = SubResource("sub_27")
+
+[node name="c101" type="CollisionShape2D" parent="Collision"]
+position = Vector2(410.0, 992.0)
+shape = SubResource("sub_48")
+
+[node name="c102" type="CollisionShape2D" parent="Collision"]
+position = Vector2(576.0, 999.0)
+shape = SubResource("sub_50")
+
+[node name="c103" type="CollisionShape2D" parent="Collision"]
+position = Vector2(435.0, 868.0)
+shape = SubResource("sub_37")
+
+[node name="c104" type="CollisionShape2D" parent="Collision"]
+position = Vector2(608.0, 872.0)
+shape = SubResource("sub_38")
+
+[node name="c105" type="CollisionShape2D" parent="Collision"]
+position = Vector2(426.0, 910.0)
+shape = SubResource("sub_38")
+
+[node name="c106" type="CollisionShape2D" parent="Collision"]
+position = Vector2(160.0, 1207.0)
+shape = SubResource("sub_51")
+
+[node name="c107" type="CollisionShape2D" parent="Collision"]
+position = Vector2(278.0, 1207.0)
+shape = SubResource("sub_51")
+
+[node name="c108" type="CollisionShape2D" parent="Collision"]
+position = Vector2(397.0, 1207.0)
+shape = SubResource("sub_51")
+
+[node name="c109" type="CollisionShape2D" parent="Collision"]
+position = Vector2(515.0, 1207.0)
+shape = SubResource("sub_51")
+
+[node name="c110" type="CollisionShape2D" parent="Collision"]
+position = Vector2(211.0, 1354.0)
+shape = SubResource("sub_51")
+
+[node name="c111" type="CollisionShape2D" parent="Collision"]
+position = Vector2(326.0, 1354.0)
+shape = SubResource("sub_51")
+
+[node name="c112" type="CollisionShape2D" parent="Collision"]
+position = Vector2(442.0, 1354.0)
+shape = SubResource("sub_51")
+
+[node name="c113" type="CollisionShape2D" parent="Collision"]
+position = Vector2(579.0, 1354.0)
+shape = SubResource("sub_52")
+
+[node name="c114" type="CollisionShape2D" parent="Collision"]
+position = Vector2(122.0, 1329.0)
+shape = SubResource("sub_53")
+
+[node name="c115" type="CollisionShape2D" parent="Collision"]
+position = Vector2(608.0, 1191.0)
+shape = SubResource("sub_54")
+
+[node name="c116" type="CollisionShape2D" parent="Collision"]
+position = Vector2(93.0, 1178.0)
+shape = SubResource("sub_37")
+
+[node name="c117" type="CollisionShape2D" parent="Collision"]
+position = Vector2(99.0, 1257.0)
+shape = SubResource("sub_45")
+
+[node name="c118" type="CollisionShape2D" parent="Collision"]
+position = Vector2(621.0, 1294.0)
+shape = SubResource("sub_38")
+
+[node name="c119" type="CollisionShape2D" parent="Collision"]
+position = Vector2(288.0, 1302.0)
+shape = SubResource("sub_45")
+
+[node name="c120" type="CollisionShape2D" parent="Collision"]
+position = Vector2(454.0, 1293.0)
+shape = SubResource("sub_37")
+
+[node name="c121" type="CollisionShape2D" parent="Collision"]
+position = Vector2(352.0, 1167.0)
+shape = SubResource("sub_30")
+
+[node name="c122" type="CollisionShape2D" parent="Collision"]
+position = Vector2(224.0, 1309.0)
+shape = SubResource("sub_28")
+
+[node name="c123" type="CollisionShape2D" parent="Collision"]
+position = Vector2(480.0, 1309.0)
+shape = SubResource("sub_28")
+
+[node name="c124" type="CollisionShape2D" parent="Collision"]
+position = Vector2(102.0, 1133.0)
+shape = SubResource("sub_28")
+
+[node name="c125" type="CollisionShape2D" parent="Collision"]
+position = Vector2(614.0, 1133.0)
+shape = SubResource("sub_28")
+
+[node name="c126" type="CollisionShape2D" parent="Collision"]
+position = Vector2(832.0, 1233.0)
+shape = SubResource("sub_55")
+
+[node name="c127" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1216.0, 1233.0)
+shape = SubResource("sub_55")
+
+[node name="c128" type="CollisionShape2D" parent="Collision"]
+position = Vector2(832.0, 1329.0)
+shape = SubResource("sub_55")
+
+[node name="c129" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1216.0, 1329.0)
+shape = SubResource("sub_55")
+
+[node name="c130" type="CollisionShape2D" parent="Collision"]
+position = Vector2(845.0, 1153.0)
+shape = SubResource("sub_56")
+
+[node name="c131" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1210.0, 1165.0)
+shape = SubResource("sub_57")
+
+[node name="c132" type="CollisionShape2D" parent="Collision"]
+position = Vector2(749.0, 1160.0)
+shape = SubResource("sub_58")
+
+[node name="c133" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1306.0, 1160.0)
+shape = SubResource("sub_59")
+
+[node name="c134" type="CollisionShape2D" parent="Collision"]
+position = Vector2(915.0, 1281.0)
+shape = SubResource("sub_27")
+
+[node name="c135" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1133.0, 1281.0)
+shape = SubResource("sub_27")
+
+[node name="c136" type="CollisionShape2D" parent="Collision"]
+position = Vector2(934.0, 1181.0)
+shape = SubResource("sub_28")
+
+[node name="c137" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1114.0, 1181.0)
+shape = SubResource("sub_28")
+
+[node name="c138" type="CollisionShape2D" parent="Collision"]
+position = Vector2(934.0, 1392.0)
+shape = SubResource("sub_28")
+
+[node name="c139" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1114.0, 1392.0)
+shape = SubResource("sub_28")
+
+[node name="c140" type="CollisionShape2D" parent="Collision"]
+position = Vector2(928.0, 1104.0)
+shape = SubResource("sub_28")
+
+[node name="c141" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1120.0, 1104.0)
+shape = SubResource("sub_28")
+
+[node name="c142" type="CollisionShape2D" parent="Collision"]
+position = Vector2(928.0, 995.0)
+shape = SubResource("sub_44")
+
+[node name="c143" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1542.0, 954.0)
+shape = SubResource("sub_54")
+
+[node name="c144" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1507.0, 959.0)
+shape = SubResource("sub_30")
+
+[node name="c145" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1577.0, 959.0)
+shape = SubResource("sub_30")
+
+[node name="c146" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1664.0, 954.0)
+shape = SubResource("sub_54")
+
+[node name="c147" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1629.0, 959.0)
+shape = SubResource("sub_30")
+
+[node name="c148" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1699.0, 959.0)
+shape = SubResource("sub_30")
+
+[node name="c149" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1786.0, 954.0)
+shape = SubResource("sub_54")
+
+[node name="c150" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1751.0, 959.0)
+shape = SubResource("sub_30")
+
+[node name="c151" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1821.0, 959.0)
+shape = SubResource("sub_30")
+
+[node name="c152" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1510.0, 1040.0)
+shape = SubResource("sub_60")
+
+[node name="c153" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1632.0, 1040.0)
+shape = SubResource("sub_60")
+
+[node name="c154" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1754.0, 1040.0)
+shape = SubResource("sub_60")
+
+[node name="c155" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1517.0, 1136.0)
+shape = SubResource("sub_51")
+
+[node name="c156" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1766.0, 1130.0)
+shape = SubResource("sub_51")
+
+[node name="c157" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1504.0, 1312.0)
+shape = SubResource("sub_61")
+
+[node name="c158" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1446.0, 1275.0)
+shape = SubResource("sub_27")
+
+[node name="c159" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1562.0, 1275.0)
+shape = SubResource("sub_27")
+
+[node name="c160" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1504.0, 1397.0)
+shape = SubResource("sub_27")
+
+[node name="c161" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1600.0, 1104.0)
+shape = SubResource("sub_28")
+
+[node name="c162" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1664.0, 1104.0)
+shape = SubResource("sub_28")
+
+[node name="c163" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1600.0, 1424.0)
+shape = SubResource("sub_28")
+
+[node name="c164" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1664.0, 1424.0)
+shape = SubResource("sub_28")
+
+[node name="c165" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1683.0, 1290.0)
+shape = SubResource("sub_44")
+
+[node name="c166" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1907.0, 1277.0)
+shape = SubResource("sub_44")
+
+[node name="c167" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1427.0, 1097.0)
+shape = SubResource("sub_30")
+
+[node name="c168" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1901.0, 950.0)
+shape = SubResource("sub_29")
+
+[node name="c169" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1900.5, 1122.0)
+shape = SubResource("sub_40")
+
+[node name="c170" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1875.0, 1417.0)
+shape = SubResource("sub_62")
+
+[node name="c171" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1440.0, 1428.0)
+shape = SubResource("sub_63")
+
+[node name="c172" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1805.0, 1422.0)
+shape = SubResource("sub_26")
+
+[node name="c173" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1696.0, 1199.0)
+shape = SubResource("sub_31")
+
+[node name="c174" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1875.0, 1193.0)
+shape = SubResource("sub_31")
+
+[node name="c175" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1728.0, 1391.0)
+shape = SubResource("sub_39")
+
+[node name="c176" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1498.0, 1078.0)
+shape = SubResource("sub_31")
+
+[node name="c177" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1856.0, 1078.0)
+shape = SubResource("sub_31")
+
+[node name="c178" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1459.0, 898.0)
+shape = SubResource("sub_30")
+
+[node name="c179" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1850.0, 879.0)
+shape = SubResource("sub_30")
+
+[node name="c180" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1632.0, 839.0)
+shape = SubResource("sub_63")
+
+[node name="c181" type="CollisionShape2D" parent="Collision"]
+position = Vector2(749.0, 1416.0)
+shape = SubResource("sub_35")
+
+[node name="c182" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1299.0, 1416.0)
+shape = SubResource("sub_35")
+
+[node name="c183" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1229.0, 1149.0)
+shape = SubResource("sub_44")
+
+[node name="c184" type="CollisionShape2D" parent="Collision"]
+position = Vector2(922.0, 1219.0)
+shape = SubResource("sub_28")
+
+[node name="c185" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1126.0, 1219.0)
+shape = SubResource("sub_28")
+
+[node name="c186" type="CollisionShape2D" parent="Collision"]
+position = Vector2(733.0, 1300.0)
+shape = SubResource("sub_54")
+
+[node name="c187" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1315.0, 1300.0)
+shape = SubResource("sub_54")
+
+[node name="c188" type="CollisionShape2D" parent="Collision"]
+position = Vector2(733.0, 1425.0)
+shape = SubResource("sub_33")
+
+[node name="c189" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1318.0, 1401.0)
+shape = SubResource("sub_32")
+
+[node name="c190" type="CollisionShape2D" parent="Collision"]
+position = Vector2(992.0, 1442.0)
+shape = SubResource("sub_30")
+
+[node name="c191" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1056.0, 1442.0)
+shape = SubResource("sub_30")
+
+[node name="c192" type="CollisionShape2D" parent="Collision"]
+position = Vector2(730.0, 1090.0)
+shape = SubResource("sub_31")
+
+[node name="c193" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1318.0, 1090.0)
+shape = SubResource("sub_31")
+
+[node name="c194" type="CollisionShape2D" parent="Collision"]
+position = Vector2(922.0, 1192.0)
+shape = SubResource("sub_27")
+
+[node name="c195" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1126.0, 1192.0)
+shape = SubResource("sub_27")
+
+[node name="c196" type="CollisionShape2D" parent="Collision"]
+position = Vector2(192.0, 471.0)
+shape = SubResource("sub_28")
+
+[node name="c197" type="CollisionShape2D" parent="Collision"]
+position = Vector2(384.0, 471.0)
+shape = SubResource("sub_28")
+
+[node name="c198" type="CollisionShape2D" parent="Collision"]
+position = Vector2(544.0, 471.0)
+shape = SubResource("sub_28")
+
+[node name="c199" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1440.0, 471.0)
+shape = SubResource("sub_28")
+
+[node name="c200" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1632.0, 471.0)
+shape = SubResource("sub_28")
+
+[node name="c201" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1824.0, 471.0)
+shape = SubResource("sub_28")
+
+[node name="c202" type="CollisionShape2D" parent="Collision"]
+position = Vector2(672.0, 557.0)
+shape = SubResource("sub_28")
+
+[node name="c203" type="CollisionShape2D" parent="Collision"]
+position = Vector2(672.0, 909.0)
+shape = SubResource("sub_28")
+
+[node name="c204" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1376.0, 557.0)
+shape = SubResource("sub_28")
+
+[node name="c205" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1376.0, 909.0)
+shape = SubResource("sub_28")
+
+[node name="c206" type="CollisionShape2D" parent="Collision"]
+position = Vector2(192.0, 1123.0)
+shape = SubResource("sub_28")
+
+[node name="c207" type="CollisionShape2D" parent="Collision"]
+position = Vector2(384.0, 1123.0)
+shape = SubResource("sub_28")
+
+[node name="c208" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1440.0, 1123.0)
+shape = SubResource("sub_28")
+
+[node name="c209" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1792.0, 1123.0)
+shape = SubResource("sub_28")
+
+[node name="c210" type="CollisionShape2D" parent="Collision"]
+position = Vector2(93.0, 588.0)
+shape = SubResource("sub_39")
+
+[node name="c211" type="CollisionShape2D" parent="Collision"]
+position = Vector2(93.0, 780.0)
+shape = SubResource("sub_39")
+
+[node name="c212" type="CollisionShape2D" parent="Collision"]
+position = Vector2(89.5, 924.0)
+shape = SubResource("sub_40")
+
+[node name="c213" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1952.0, 572.0)
+shape = SubResource("sub_39")
+
+[node name="c214" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1952.0, 764.0)
+shape = SubResource("sub_31")
+
+[node name="c215" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1951.5, 988.0)
+shape = SubResource("sub_40")
+
+[node name="c216" type="CollisionShape2D" parent="Collision"]
+position = Vector2(640.0, 334.0)
+shape = SubResource("sub_27")
+
+[node name="c217" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1376.0, 334.0)
+shape = SubResource("sub_27")
+
+[node name="c218" type="CollisionShape2D" parent="Collision"]
+position = Vector2(256.0, 469.0)
+shape = SubResource("sub_38")
+
+[node name="c219" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1504.0, 468.0)
+shape = SubResource("sub_37")
+
+[node name="c220" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1728.0, 470.0)
+shape = SubResource("sub_30")
+
+[node name="c221" type="CollisionShape2D" parent="Collision"]
+position = Vector2(128.0, 470.0)
+shape = SubResource("sub_30")
+
+[node name="c222" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1744.0, 1232.0)
+shape = SubResource("sub_64")
+
+[node name="c223" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1776.0, 1232.0)
+shape = SubResource("sub_64")
+
+[node name="c224" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1808.0, 1232.0)
+shape = SubResource("sub_64")
+
+[node name="c225" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1840.0, 1232.0)
+shape = SubResource("sub_64")
+
+[node name="c226" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1712.0, 1264.0)
+shape = SubResource("sub_64")
+
+[node name="c227" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1744.0, 1264.0)
+shape = SubResource("sub_64")
+
+[node name="c228" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1776.0, 1264.0)
+shape = SubResource("sub_64")
+
+[node name="c229" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1808.0, 1264.0)
+shape = SubResource("sub_64")
+
+[node name="c230" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1840.0, 1264.0)
+shape = SubResource("sub_64")
+
+[node name="c231" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1872.0, 1264.0)
+shape = SubResource("sub_64")
+
+[node name="c232" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1712.0, 1296.0)
+shape = SubResource("sub_64")
+
+[node name="c233" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1744.0, 1296.0)
+shape = SubResource("sub_64")
+
+[node name="c234" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1776.0, 1296.0)
+shape = SubResource("sub_64")
+
+[node name="c235" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1808.0, 1296.0)
+shape = SubResource("sub_64")
+
+[node name="c236" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1840.0, 1296.0)
+shape = SubResource("sub_64")
+
+[node name="c237" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1872.0, 1296.0)
+shape = SubResource("sub_64")
+
+[node name="c238" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1712.0, 1328.0)
+shape = SubResource("sub_64")
+
+[node name="c239" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1744.0, 1328.0)
+shape = SubResource("sub_64")
+
+[node name="c240" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1776.0, 1328.0)
+shape = SubResource("sub_64")
+
+[node name="c241" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1808.0, 1328.0)
+shape = SubResource("sub_64")
+
+[node name="c242" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1840.0, 1328.0)
+shape = SubResource("sub_64")
+
+[node name="c243" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1744.0, 1360.0)
+shape = SubResource("sub_64")
+
+[node name="c244" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1776.0, 1360.0)
+shape = SubResource("sub_64")
+
+[node name="c245" type="CollisionShape2D" parent="Collision"]
+position = Vector2(1808.0, 1360.0)
+shape = SubResource("sub_64")
+
+[node name="LightingLayer" type="Node2D" parent="."]
+z_index = 10
+
+[node name="GroundLighting" type="Sprite2D" parent="LightingLayer"]
+position = Vector2(0, 0)
+centered = false
+texture = ExtResource("122")
+material = SubResource("sub_1")
+
+[node name="SunBeams" type="Sprite2D" parent="LightingLayer"]
+position = Vector2(0, 0)
+centered = false
+texture = ExtResource("123")
+material = SubResource("sub_1")
+
+[node name="DecorGlow" type="Sprite2D" parent="LightingLayer"]
+position = Vector2(0, 0)
+centered = false
+texture = ExtResource("124")
+material = SubResource("sub_1")
+
+[node name="AmbientOverlay" type="Sprite2D" parent="LightingLayer"]
+position = Vector2(0, 0)
+centered = false
+texture = ExtResource("125")

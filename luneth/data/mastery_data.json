@@ -1,0 +1,55 @@
+{
+  "_note": "Mastery is cosmetic and prestige only. No permanent stat bonuses.",
+  "ranks": [
+    {
+      "name": "Novice",
+      "points": 0,
+      "rewards": []
+    },
+    {
+      "name": "Adept",
+      "points": 1500,
+      "rewards": [
+        "title_gale_initiate",
+        "badge_adept"
+      ]
+    },
+    {
+      "name": "Expert",
+      "points": 5000,
+      "rewards": [
+        "dagger_trail_expert",
+        "badge_expert",
+        "portrait_variant_1"
+      ]
+    },
+    {
+      "name": "Master",
+      "points": 12000,
+      "rewards": [
+        "weapon_skin_astral_master",
+        "victory_animation_master",
+        "title_astral_wind_dancer",
+        "badge_master"
+      ]
+    }
+  ],
+  "events": {
+    "attack": {
+      "points": 1,
+      "min_interval_ms": 120
+    },
+    "transition": {
+      "points": 2,
+      "min_interval_ms": 200
+    },
+    "perfect_dodge": {
+      "points": 8,
+      "min_interval_ms": 800
+    },
+    "wind_dance_activated": {
+      "points": 15,
+      "min_interval_ms": 5000
+    }
+  }
+}

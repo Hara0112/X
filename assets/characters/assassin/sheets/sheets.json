@@ -1,0 +1,92 @@
+{
+  "frame_size": [
+    192,
+    192
+  ],
+  "feet_y": 170,
+  "scale": 0.5,
+  "actions": {
+    "idle": {
+      "file": "idle.png",
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "file": "run.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "run": {
+      "file": "run.png",
+      "frames": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "attack_1": {
+      "file": "attack.png",
+      "frames": 4,
+      "fps": 60,
+      "loop": false,
+      "durations": [
+        2,
+        2,
+        6,
+        4
+      ],
+      "frame_size": [
+        256,
+        224
+      ]
+    },
+    "attack_2": {
+      "file": "attack.png",
+      "frames": 4,
+      "fps": 60,
+      "loop": false,
+      "durations": [
+        1,
+        2,
+        6,
+        4
+      ],
+      "frame_size": [
+        256,
+        224
+      ]
+    },
+    "attack_3": {
+      "file": "attack.png",
+      "frames": 4,
+      "fps": 60,
+      "loop": false,
+      "durations": [
+        2,
+        3,
+        8,
+        6
+      ],
+      "frame_size": [
+        256,
+        224
+      ]
+    },
+    "attack_4": {
+      "file": "attack.png",
+      "frames": 4,
+      "fps": 60,
+      "loop": false,
+      "durations": [
+        4,
+        4,
+        10,
+        10
+      ],
+      "frame_size": [
+        256,
+        224
+      ]
+    }
+  }
+}

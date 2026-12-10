@@ -1,0 +1,77 @@
+{
+  "_note": "Four skills only. Hit/motion frames are counted from skill start. Values are adjustable.",
+  "skills": {},
+  "combo": {
+    "starters": [
+      "attack_1",
+      "dash"
+    ],
+    "chain_timeout_frames": 130,
+    "max_dash_cancels_per_chain": 2,
+    "transitions": [
+      {
+        "from": [
+          "attack_1"
+        ],
+        "to": "attack_2",
+        "window": [
+          8,
+          22
+        ]
+      },
+      {
+        "from": [
+          "attack_2"
+        ],
+        "to": "attack_3",
+        "window": [
+          7,
+          22
+        ]
+      },
+      {
+        "from": [
+          "attack_3"
+        ],
+        "to": "attack_4",
+        "window": [
+          10,
+          28
+        ]
+      },
+      {
+        "from": [
+          "attack_4"
+        ],
+        "to": "attack_1",
+        "window": [
+          20,
+          40
+        ]
+      },
+      {
+        "from": [
+          "attack_1",
+          "attack_2",
+          "attack_3",
+          "attack_4"
+        ],
+        "to": "dash",
+        "window": [
+          5,
+          36
+        ]
+      },
+      {
+        "from": [
+          "dash"
+        ],
+        "to": "attack_1",
+        "window": [
+          3,
+          26
+        ]
+      }
+    ]
+  }
+}

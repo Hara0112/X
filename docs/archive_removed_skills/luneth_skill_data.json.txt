@@ -1,0 +1,89 @@
+{
+  "_note": "Four skills only. Hit/motion frames are counted from skill start. Values are adjustable.",
+  "skills": {
+    "gale_rend": {
+      "name": "Gale Rend", "role": "Combo starter / gap closer", "cooldown": 6.0, "total_frames": 28,
+      "motion": [ { "from": 8, "to": 14, "distance": 90, "direction": "input_or_facing" } ],
+      "hits": [
+        { "frame": 10, "damage_mult": 1.1, "radius": 40, "arc": 140, "offset": 12, "marks": 1, "knockback": 30, "hitstop_frames": 3 },
+        { "frame": 13, "damage_mult": 0.9, "radius": 38, "arc": 160, "offset": 14, "knockback": 30, "hitstop_frames": 3 }
+      ],
+      "followup": {
+        "window": [12, 27], "total_frames": 20,
+        "motion": [ { "from": 2, "to": 8, "distance": 70, "direction": "input_or_facing" } ],
+        "hits": [ { "frame": 6, "damage_mult": 1.0, "radius": 38, "arc": 150, "offset": 12, "hitstop_frames": 3 } ]
+      }
+    },
+    "tempest_waltz": {
+      "name": "Tempest Waltz", "role": "Multi-hit close pressure", "cooldown": 9.0, "total_frames": 44,
+      "enhanced_from": "gale_rend", "enhanced_damage_mult": 1.15,
+      "motion": [ { "from": 6, "to": 30, "distance": 30, "direction": "input_or_facing" } ],
+      "hits": [
+        { "frame": 8, "damage_mult": 0.55, "radius": 44, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 14, "damage_mult": 0.55, "radius": 44, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 20, "damage_mult": 0.55, "radius": 44, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 26, "damage_mult": 0.55, "radius": 44, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 34, "damage_mult": 1.1, "radius": 60, "arc": 120, "offset": 18, "marks": 1, "knockback": 40, "hitstop_frames": 4 }
+      ]
+    },
+    "astral_mirage": {
+      "name": "Astral Mirage", "role": "Deception / repositioning", "cooldown": 12.0, "total_frames": 52,
+      "afterimages": { "spawn_frames": [2, 5, 8, 11], "alpha": 0.35 },
+      "motion": [
+        { "from": 16, "to": 19, "distance": 60, "direction": "input_or_facing" },
+        { "from": 25, "to": 28, "distance": 50, "direction": "input_or_facing" },
+        { "from": 33, "to": 36, "distance": 50, "direction": "input_or_facing" },
+        { "from": 42, "to": 46, "distance": 80, "direction": "input_or_facing" }
+      ],
+      "hits": [
+        { "frame": 19, "damage_mult": 0.7, "radius": 38, "arc": 150, "offset": 10, "hitstop_frames": 2 },
+        { "frame": 28, "damage_mult": 0.7, "radius": 38, "arc": 150, "offset": 10, "hitstop_frames": 2 },
+        { "frame": 36, "damage_mult": 0.7, "radius": 38, "arc": 150, "offset": 10, "hitstop_frames": 2 },
+        { "frame": 46, "damage_mult": 1.2, "radius": 44, "arc": 80, "offset": 20, "marks": 1, "knockback": 50, "hitstop_frames": 4 }
+      ]
+    },
+    "celestial_requiem": {
+      "name": "Celestial Requiem", "role": "Major finisher", "cooldown": 30.0, "total_frames": 96,
+      "motion": [ { "from": 20, "to": 30, "distance": 60, "direction": "input_or_facing" } ],
+      "hits": [
+        { "frame": 28, "damage_mult": 0.5, "radius": 56, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 34, "damage_mult": 0.5, "radius": 56, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 40, "damage_mult": 0.5, "radius": 56, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 46, "damage_mult": 0.5, "radius": 56, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 52, "damage_mult": 0.5, "radius": 56, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 58, "damage_mult": 0.5, "radius": 56, "arc": 360, "hitstop_frames": 2 },
+        { "frame": 76, "damage_mult": 1.2, "radius": 80, "arc": 360, "knockback": 80, "stagger": 3.0, "hitstop_frames": 8, "finisher": true, "consume_marks": true, "mark_scaling": [1.0, 1.3, 1.65, 2.2] }
+      ]
+    }
+  },
+  "combo": {
+    "starters": ["attack_1", "gale_rend", "tempest_waltz", "astral_mirage", "celestial_requiem", "dash"],
+    "chain_timeout_frames": 130,
+    "max_dash_cancels_per_chain": 2,
+    "transitions": [
+      { "from": ["attack_1"], "to": "attack_2", "window": [8, 22] },
+      { "from": ["attack_2"], "to": "attack_3", "window": [7, 22] },
+      { "from": ["attack_3"], "to": "attack_4", "window": [10, 28] },
+      { "from": ["attack_4"], "to": "attack_1", "window": [20, 40] },
+      { "from": ["attack_1", "attack_2"], "to": "gale_rend", "window": [6, 26] },
+      { "from": ["attack_3", "attack_4"], "to": "gale_rend", "window": [10, 34] },
+      { "from": ["attack_1", "attack_2", "attack_3", "attack_4"], "to": "dash", "window": [5, 36] },
+      { "from": ["gale_rend"], "to": "attack_1", "window": [14, 44] },
+      { "from": ["gale_rend"], "to": "tempest_waltz", "window": [14, 48] },
+      { "from": ["gale_rend"], "to": "astral_mirage", "window": [16, 52] },
+      { "from": ["gale_rend"], "to": "dash", "window": [10, 48] },
+      { "from": ["tempest_waltz"], "to": "dash", "window": [20, 64] },
+      { "from": ["tempest_waltz"], "to": "astral_mirage", "window": [34, 74] },
+      { "from": ["tempest_waltz"], "to": "celestial_requiem", "window": [38, 74] },
+      { "from": ["tempest_waltz"], "to": "attack_1", "window": [38, 66] },
+      { "from": ["astral_mirage"], "to": "celestial_requiem", "window": [46, 84] },
+      { "from": ["astral_mirage"], "to": "dash", "window": [40, 80] },
+      { "from": ["astral_mirage"], "to": "attack_1", "window": [48, 76] },
+      { "from": ["celestial_requiem"], "to": "dash", "window": [84, 120] },
+      { "from": ["dash"], "to": "attack_1", "window": [3, 26] },
+      { "from": ["dash"], "to": "gale_rend", "window": [3, 26] },
+      { "from": ["dash"], "to": "tempest_waltz", "window": [3, 26] },
+      { "from": ["dash"], "to": "astral_mirage", "window": [3, 30] }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": "mage",
+  "name": "Seraphyne",
+  "sheet_dir": "mage",
+  "stats": {
+    "max_hp": 360,
+    "defense": 4,
+    "attack_power": 110,
+    "crit_chance": 8.0,
+    "crit_damage": 1.5,
+    "hitstun_frames": 20,
+    "post_hit_invuln_frames": 30
+  },
+  "movement": {
+    "walk_speed": 66,
+    "run_speed": 100,
+    "run_threshold": 0.6,
+    "acceleration": 1100,
+    "deceleration": 1700
+  },
+  "resource": {
+    "id": "mana",
+    "label": "lbl_mana",
+    "max": 100.0,
+    "start": 100.0,
+    "regen_per_sec": 7.0,
+    "color": "78aaff"
+  },
+  "aim_assist": {
+    "range": 250.0,
+    "cone_deg": 360.0
+  },
+  "default_slots": [
+    "frost_nova",
+    "meteor_fall",
+    "blink",
+    "astral_cataclysm"
+  ],
+  "resonance": {
+    "max_charges": 3,
+    "decay_seconds": 8.0,
+    "bonus_per_charge": 0.6,
+    "explode_radius_per_charge": 14.0,
+    "basic_mana_gain": 2.0
+  },
+  "basic": {
+    "name": "Astral Bolt",
+    "desc": "Đạn phép bay thẳng, tự ngắm. Cộng hưởng nguyên tố làm đạn mạnh và nổ lan.",
+    "icon": "astral_bolt",
+    "cooldown": 0.0,
+    "cost": 0,
+    "total_frames": 24,
+    "move_mult": 0.5,
+    "events": [
+      {
+        "frame": 10,
+        "type": "projectile",
+        "speed": 230,
+        "range": 210,
+        "damage_mult": 0.9,
+        "radius": 6,
+        "pierce": 0,
+        "element": "astral",
+        "color": "b08cff",
+        "is_basic_bolt": true
+      }
+    ]
+  },
+  "skills": {
+    "frost_nova": {
+      "name": "Frost Nova",
+      "desc": "Sóng băng quanh người, làm chậm kẻ địch 40% trong 3 giây.",
+      "icon": "frost_nova",
+      "branch": "support",
+      "element": "frost",
+      "cooldown": 8.0,
+      "cost": 25,
+      "total_frames": 34,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "frame": 12,
+          "type": "aoe",
+          "at": "self",
+          "radius": 72,
+          "damage_mult": 1.4,
+          "knockback": 35,
+          "stagger": 1.0,
+          "element": "frost",
+          "color": "aaebff",
+          "status": {
+            "id": "slow",
+            "duration": 3.0,
+            "power": 0.4
+          }
+        }
+      ]
+    },
+    "meteor_fall": {
+      "name": "Meteor Fall",
+      "desc": "Gọi thiên thạch rơi xuống vùng được báo trước, sát thương lớn.",
+      "icon": "meteor_fall",
+      "branch": "offensive",
+      "element": "flame",
+      "cooldown": 14.0,
+      "cost": 40,
+      "total_frames": 76,
+      "move_mult": 0.0,
+      "target": {
+        "mode": "ahead_or_target",
+        "distance": 120,
+        "range": 200
+      },
+      "events": [
+        {
+          "frame": 1,
+          "type": "telegraph",
+          "shape": "circle",
+          "at": "cast_point",
+          "radius": 52,
+          "duration_frames": 56,
+          "color": "ff9638"
+        },
+        {
+          "frame": 58,
+          "type": "aoe",
+          "at": "cast_point",
+          "radius": 52,
+          "damage_mult": 4.4,
+          "knockback": 70,
+          "stagger": 2.0,
+          "element": "flame",
+          "color": "ff9638"
+        }
+      ]
+    },
+    "blink": {
+      "name": "Blink",
+      "desc": "Dịch chuyển tức thời (bất tử ngắn) và tăng 30% tốc độ chạy trong 2,5 giây.",
+      "icon": "blink",
+      "branch": "mobility",
+      "cooldown": 6.0,
+      "cost": 10,
+      "total_frames": 20,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "from": 1,
+          "to": 12,
+          "type": "invuln"
+        },
+        {
+          "frame": 5,
+          "type": "blink",
+          "distance": 110,
+          "direction": "input_or_facing"
+        },
+        {
+          "frame": 5,
+          "type": "buff",
+          "stat": "move_speed",
+          "mult": 1.3,
+          "duration": 2.5
+        }
+      ]
+    },
+    "astral_cataclysm": {
+      "name": "Astral Cataclysm",
+      "desc": "Chiêu cuối: tích tụ rồi nổ tinh tú diện rộng hai đợt.",
+      "icon": "astral_cataclysm",
+      "branch": "special",
+      "element": "astral",
+      "cooldown": 35.0,
+      "cost": 70,
+      "total_frames": 120,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "frame": 1,
+          "type": "telegraph",
+          "shape": "circle",
+          "at": "self",
+          "radius": 130,
+          "duration_frames": 78,
+          "color": "b08cff"
+        },
+        {
+          "frame": 80,
+          "type": "aoe",
+          "at": "self",
+          "radius": 130,
+          "damage_mult": 7.5,
+          "knockback": 90,
+          "stagger": 3.0,
+          "element": "astral",
+          "color": "b08cff"
+        },
+        {
+          "frame": 92,
+          "type": "aoe",
+          "at": "self",
+          "radius": 160,
+          "damage_mult": 3.0,
+          "knockback": 120,
+          "stagger": 1.0,
+          "element": "astral",
+          "color": "e6d8ff"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_note": "Adjustable balance values. Frames are at 60 FPS. Distances are in pixels for a 640x360 pixel-art viewport.",
+  "stats": { "max_hp": 480, "defense": 8, "attack_power": 100, "hitstun_frames": 18, "post_hit_invuln_frames": 30 },
+  "movement": { "walk_speed": 70, "run_speed": 110, "run_threshold": 0.6, "acceleration": 1200, "deceleration": 1800 },
+  "aim_assist": { "range": 70 },
+  "dash": { "distance": 80, "duration_frames": 10, "recovery_frames": 5, "cooldown": 0.8, "iframe_start": 1, "iframe_end": 7 },
+  "normal_attack": {
+    "stages": [
+      { "id": "attack_1", "name": "Fang Slash", "weapon": "astral_fang", "startup": 4, "active": 3, "recovery": 7, "hit_frames": [5], "damage_mult": 1.0, "radius": 36, "arc": 120, "offset": 6, "lunge_distance": 6, "knockback": 20, "stagger": 1.0, "hitstop_frames": 3 },
+      { "id": "attack_2", "name": "Zephyr Cross", "weapon": "zephyr_edge", "startup": 3, "active": 3, "recovery": 7, "hit_frames": [4], "damage_mult": 0.9, "radius": 34, "arc": 140, "offset": 6, "lunge_distance": 6, "knockback": 20, "stagger": 1.0, "hitstop_frames": 3 },
+      { "id": "attack_3", "name": "Twin Crescent", "weapon": "both", "startup": 5, "active": 5, "recovery": 9, "hit_frames": [6, 9], "damage_mult": 0.6, "radius": 40, "arc": 200, "offset": 4, "lunge_distance": 8, "knockback": 25, "stagger": 1.0, "hitstop_frames": 3 },
+      { "id": "attack_4", "name": "Astral Break", "weapon": "both", "startup": 8, "active": 4, "recovery": 16, "hit_frames": [9], "damage_mult": 1.8, "radius": 46, "arc": 90, "offset": 12, "lunge_distance": 24, "knockback": 60, "stagger": 2.0, "hitstop_frames": 5, "finisher": true }
+    ]
+  },
+  "flow": {
+    "max": 100, "level_thresholds": [0, 30, 65, 100], "decay_delay": 3.0, "decay_rate": 8.0,
+    "repeat_free_count": 3, "repeat_penalty": 0.4, "recent_window": 6,
+    "gains": { "hit": 2.0, "transition": 5.0, "perfect_dodge": 10.0, "mark_applied": 3.0 }
+  },
+  "wind_dance": { "duration": 12.0, "activation_frames": 30, "combo_window_bonus_frames": 4, "dash_cooldown_mult": 0.7 },
+  "wind_mark": { "max": 3, "duration": 6.0, "boss_duration_mult": 0.6, "boss_gain_cooldown": 0.5 }
+}

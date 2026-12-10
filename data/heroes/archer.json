@@ -1,0 +1,338 @@
+{
+  "id": "archer",
+  "name": "Kaelen",
+  "sheet_dir": "archer",
+  "stats": {
+    "max_hp": 400,
+    "defense": 5,
+    "attack_power": 95,
+    "crit_chance": 15.0,
+    "crit_damage": 1.6,
+    "hitstun_frames": 18,
+    "post_hit_invuln_frames": 30
+  },
+  "movement": {
+    "walk_speed": 72,
+    "run_speed": 112,
+    "run_threshold": 0.6,
+    "acceleration": 1200,
+    "deceleration": 1800
+  },
+  "resource": {
+    "id": "focus",
+    "label": "lbl_focus",
+    "max": 100.0,
+    "start": 0.0,
+    "regen_per_sec": 0.0,
+    "color": "e8cf6a"
+  },
+  "aim_assist": {
+    "range": 140.0,
+    "cone_deg": 360.0,
+    "homing_deg_per_sec": 220.0
+  },
+  "default_slots": [
+    "star_shot",
+    "crystal_pierce",
+    "lunar_dash",
+    "celestial_nova"
+  ],
+  "focus": {
+    "still_gain_per_sec": 6.0,
+    "still_delay": 0.5
+  },
+  "basic": {
+    "name": "Quick Shot",
+    "desc": "Bắn tỉa chính xác, nhịp bắn chậm (~0,7 giây/phát). Mỗi phát trúng tăng Focus.",
+    "icon": "quick_shot",
+    "cooldown": 0.0,
+    "cost": 0,
+    "total_frames": 42,
+    "move_mult": 0.5,
+    "events": [
+      {
+        "frame": 12,
+        "type": "projectile",
+        "speed": 320,
+        "range": 150,
+        "damage_mult": 0.7,
+        "radius": 5,
+        "pierce": 0,
+        "element": "physical",
+        "color": "e8cf6a",
+        "hit_gain": 5.0,
+        "sprite": "bullet",
+        "impact": "archer",
+        "muzzle": 24,
+        "muzzle_y": -6,
+        "muzzle_dirs": {
+          "e": [
+            19,
+            -34
+          ],
+          "se": [
+            19,
+            -34
+          ],
+          "s": [
+            0,
+            -28
+          ],
+          "sw": [
+            -27,
+            -34
+          ],
+          "w": [
+            -27,
+            -34
+          ],
+          "nw": [
+            -27,
+            -34
+          ],
+          "n": [
+            18,
+            -41
+          ],
+          "ne": [
+            19,
+            -34
+          ]
+        }
+      }
+    ]
+  },
+  "skills": {
+    "star_shot": {
+      "name": "Star Shot",
+      "desc": "Ngắm ngắn rồi bắn một viên đạn năng lượng 150% ATK. Trúng đích: +1 Tinh Thể.",
+      "icon": "star_shot",
+      "cooldown": 6.0,
+      "cost": 0,
+      "total_frames": 40,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "frame": 2,
+          "type": "fx",
+          "name": "lock_on"
+        },
+        {
+          "frame": 21,
+          "type": "projectile",
+          "speed": 420,
+          "range": 220,
+          "damage_mult": 1.5,
+          "radius": 6,
+          "pierce": 0,
+          "element": "star",
+          "color": "7fa8ff",
+          "hit_gain": 8.0,
+          "crystal_gain": 1,
+          "sprite": "star_bullet",
+          "impact": "star",
+          "muzzle": 40,
+          "muzzle_y": -6,
+          "sprite_w": 48,
+          "sprite_tip": 6,
+          "muzzle_dirs": {
+            "e": [
+              19,
+              -34
+            ],
+            "se": [
+              19,
+              -34
+            ],
+            "s": [
+              0,
+              -28
+            ],
+            "sw": [
+              -27,
+              -34
+            ],
+            "w": [
+              -27,
+              -34
+            ],
+            "nw": [
+              -27,
+              -34
+            ],
+            "n": [
+              18,
+              -41
+            ],
+            "ne": [
+              19,
+              -34
+            ]
+          }
+        }
+      ]
+    },
+    "crystal_pierce": {
+      "name": "Crystal Pierce",
+      "desc": "Sạc 0,4 giây, vừa sạc vừa kéo trên chính nút kỹ năng để xoay hướng, rồi bắn tia xuyên theo hướng đã chọn (KHÔNG tự ngắm): 3 đợt x 100% ATK.",
+      "icon": "crystal_pierce",
+      "cooldown": 9.0,
+      "cost": 0,
+      "total_frames": 52,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "frame": 1,
+          "type": "telegraph",
+          "shape": "line",
+          "length": 220,
+          "width": 3,
+          "duration_frames": 23,
+          "color": "7fa8ff"
+        },
+        {
+          "frame": 24,
+          "repeat": {
+            "every": 6,
+            "to": 36
+          },
+          "type": "beam",
+          "length": 220,
+          "width": 14,
+          "damage_mult": 1.0,
+          "element": "star",
+          "color": "7fa8ff",
+          "hit_gain": 3.0,
+          "muzzle": 40,
+          "muzzle_y": -6,
+          "muzzle_dirs": {
+            "e": [
+              19,
+              -34
+            ],
+            "se": [
+              19,
+              -34
+            ],
+            "s": [
+              0,
+              -28
+            ],
+            "sw": [
+              -27,
+              -34
+            ],
+            "w": [
+              -27,
+              -34
+            ],
+            "nw": [
+              -27,
+              -34
+            ],
+            "n": [
+              18,
+              -41
+            ],
+            "ne": [
+              19,
+              -34
+            ]
+          }
+        }
+      ],
+      "aim": "facing",
+      "steer_until": 23
+    },
+    "lunar_dash": {
+      "name": "Lunar Dash",
+      "desc": "Lướt nhanh theo hướng đang nhìn lúc bấm nút (vuốt ngay lúc bấm để đổi hướng), KHÔNG tự ngắm. Miễn nhiễm 0,25 giây, vệt năng lượng 80% ATK.",
+      "icon": "lunar_dash",
+      "cooldown": 7.0,
+      "cost": 0,
+      "total_frames": 16,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "from": 1,
+          "to": 12,
+          "type": "motion",
+          "direction": "aim",
+          "distance": 90
+        },
+        {
+          "from": 1,
+          "to": 15,
+          "type": "invuln"
+        },
+        {
+          "frame": 13,
+          "type": "trail",
+          "width": 18,
+          "damage_mult": 0.8,
+          "element": "star",
+          "color": "9fb8ff"
+        }
+      ],
+      "aim": "facing"
+    },
+    "celestial_nova": {
+      "name": "Celestial Nova",
+      "desc": "Triệu hồi vòng ma pháp, tinh thể rơi xuống rồi một luồng đạn cực mạnh giáng xuống khu vực: 500% ATK, làm chậm 2 giây.",
+      "icon": "celestial_nova",
+      "cooldown": 20.0,
+      "cost": 0,
+      "total_frames": 78,
+      "move_mult": 0.0,
+      "target": {
+        "range": 160,
+        "distance": 90
+      },
+      "events": [
+        {
+          "frame": 1,
+          "type": "telegraph",
+          "shape": "circle",
+          "radius": 56,
+          "at": "cast_point",
+          "duration_frames": 53,
+          "color": "7fa8ff"
+        },
+        {
+          "frame": 1,
+          "type": "fx",
+          "name": "nova_circle",
+          "at": "cast_point"
+        },
+        {
+          "frame": 20,
+          "type": "crystals",
+          "radius": 56,
+          "at": "cast_point",
+          "duration_frames": 34,
+          "color": "7fa8ff"
+        },
+        {
+          "frame": 54,
+          "type": "aoe",
+          "radius": 56,
+          "at": "cast_point",
+          "damage_mult": 5.0,
+          "element": "star",
+          "color": "7fa8ff",
+          "hit_gain": 20.0,
+          "status": {
+            "id": "slow",
+            "duration": 2.0,
+            "power": 0.4
+          },
+          "burst": "nova"
+        }
+      ]
+    }
+  },
+  "aim_reticle": true,
+  "crystal": {
+    "max": 5
+  }
+}

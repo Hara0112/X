@@ -1,0 +1,50 @@
+{
+  "frame_size": [
+    192,
+    192
+  ],
+  "feet_y": 170,
+  "scale": 0.5,
+  "actions": {
+    "idle": {
+      "file": "idle.png",
+      "frames": 4,
+      "fps": 4,
+      "loop": true
+    },
+    "walk": {
+      "file": "walk.png",
+      "frames": 1,
+      "fps": 8,
+      "loop": true
+    },
+    "run": {
+      "file": "run.png",
+      "frames": 4,
+      "fps": 14,
+      "loop": true
+    },
+    "attack": {
+      "file": "attack.png",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "frame_size": [
+        352,
+        256
+      ]
+    },
+    "hit": {
+      "file": "hit.png",
+      "frames": 1,
+      "fps": 10,
+      "loop": false
+    },
+    "death": {
+      "file": "death.png",
+      "frames": 1,
+      "fps": 6,
+      "loop": false
+    }
+  }
+}

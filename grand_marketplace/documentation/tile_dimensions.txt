@@ -1,0 +1,14 @@
+GRAND MARKETPLACE - DIMENSIONS
+Base tile: 32x32 px. Map: 64x48 tiles = 2048x1536 px.
+Camera/viewport: 640x360 (viewport stretch, nearest filtering, pixel snapping on).
+Light direction: top-left (north-west); shadows fall to the south-east.
+Sprite pivot: bottom-centre for props and buildings. In the scene each Sprite2D node sits at (left, sort_y) with centered=false and an
+offset so the Sorted node (y_sort_enabled) orders objects by their foot line. Stalls are split into *_back (canopy + back wall, sorts behind
+NPCs) and *_counter (counter + goods, sorts in front of NPCs) so a merchant NPC stands between them (NpcSpot marker).
+Tilesets (32x32 cells, 16 columns):
+  ground.png (16x6): row0 grass/flowers/dirt; row1 paving A (0-3), paving B (4-7), inlays; row2 paving A curb variants by 4-bit mask (N=1,E=2,S=4,W=8 = neighbour is NOT paving);
+  row3 paving B curbs; row4 pond water + stone shore by the same mask; row5 wood floor (0-3), hedge (4-7).
+  architecture.png (16x4): wall, plaster, roof, plank, beam, stairs, column, window, shutter, door, bars modules.
+  decorations.png (16x2): transparent floor details (tufts, pebbles, petals, leaves, puddle, crack, moss, straw).
+Layers (bottom to top): GroundLayer (TileMapLayer) > GroundDecals (+ animated pond) > ShadowLayer > Sorted (buildings, props, fountain + animated water, Luneth) > LightingLayer (z=10: ground light, sunbeams, glows = additive; ambient = normal blend).
+Collision: StaticBody2D "Collision" on physics layer 1 (world). Interactions: Area2D (InteractionPoint) on mask 2 (player).

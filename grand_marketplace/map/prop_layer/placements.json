@@ -1,0 +1,2392 @@
+[
+{
+"name": "b_auction",
+"node": "b_auction",
+"x": 736,
+"y": 64,
+"sort": 320,
+"layer": "buildings",
+"w": 576,
+"h": 256
+},
+{
+"name": "b_bank",
+"node": "b_bank",
+"x": 96,
+"y": 96,
+"sort": 320,
+"layer": "buildings",
+"w": 320,
+"h": 224
+},
+{
+"name": "b_storage",
+"node": "b_storage",
+"x": 448,
+"y": 128,
+"sort": 320,
+"layer": "buildings",
+"w": 192,
+"h": 192
+},
+{
+"name": "b_premium",
+"node": "b_premium",
+"x": 1440,
+"y": 96,
+"sort": 320,
+"layer": "buildings",
+"w": 480,
+"h": 224
+},
+{
+"name": "b_weapon",
+"node": "b_weapon",
+"x": 128,
+"y": 480,
+"sort": 640,
+"layer": "buildings",
+"w": 224,
+"h": 160
+},
+{
+"name": "b_armor",
+"node": "b_armor",
+"x": 384,
+"y": 480,
+"sort": 640,
+"layer": "buildings",
+"w": 224,
+"h": 160
+},
+{
+"name": "b_enchant",
+"node": "b_enchant",
+"x": 1440,
+"y": 480,
+"sort": 640,
+"layer": "buildings",
+"w": 256,
+"h": 160
+},
+{
+"name": "b_special",
+"node": "b_special",
+"x": 1728,
+"y": 480,
+"sort": 640,
+"layer": "buildings",
+"w": 192,
+"h": 160
+},
+{
+"name": "b_blacksmith",
+"node": "b_blacksmith",
+"x": 128,
+"y": 832,
+"sort": 992,
+"layer": "buildings",
+"w": 288,
+"h": 160
+},
+{
+"name": "gate",
+"node": "gate",
+"x": 800,
+"y": 1376,
+"sort": 1536,
+"layer": "buildings",
+"w": 448,
+"h": 160
+},
+{
+"name": "fountain",
+"node": "fountain_1",
+"x": 954,
+"y": 690,
+"sort": 840,
+"layer": "props",
+"w": 140,
+"h": 150
+},
+{
+"name": "flowerbed_a",
+"node": "flowerbed_a_1",
+"x": 864,
+"y": 620,
+"sort": 656,
+"layer": "props",
+"w": 64,
+"h": 36
+},
+{
+"name": "flowerbed_c",
+"node": "flowerbed_c_1",
+"x": 1120,
+"y": 620,
+"sort": 656,
+"layer": "props",
+"w": 64,
+"h": 36
+},
+{
+"name": "flowerbed_a",
+"node": "flowerbed_a_2",
+"x": 864,
+"y": 882,
+"sort": 918,
+"layer": "props",
+"w": 64,
+"h": 36
+},
+{
+"name": "flowerbed_c",
+"node": "flowerbed_c_2",
+"x": 1120,
+"y": 882,
+"sort": 918,
+"layer": "props",
+"w": 64,
+"h": 36
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_1",
+"x": 1173,
+"y": 926,
+"sort": 948,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_2",
+"x": 833,
+"y": 926,
+"sort": 948,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_3",
+"x": 833,
+"y": 586,
+"sort": 609,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_4",
+"x": 1173,
+"y": 586,
+"sort": 609,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "banner_red",
+"node": "banner_red_1",
+"x": 923,
+"y": 622,
+"sort": 691,
+"layer": "props",
+"w": 23,
+"h": 69
+},
+{
+"name": "banner_green",
+"node": "banner_green_1",
+"x": 1102,
+"y": 622,
+"sort": 691,
+"layer": "props",
+"w": 23,
+"h": 69
+},
+{
+"name": "banner_green",
+"node": "banner_green_2",
+"x": 923,
+"y": 840,
+"sort": 908,
+"layer": "props",
+"w": 23,
+"h": 69
+},
+{
+"name": "banner_red",
+"node": "banner_red_2",
+"x": 1102,
+"y": 840,
+"sort": 908,
+"layer": "props",
+"w": 23,
+"h": 69
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_1",
+"x": 944,
+"y": 416,
+"sort": 467,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_2",
+"x": 1091,
+"y": 416,
+"sort": 467,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_3",
+"x": 944,
+"y": 1027,
+"sort": 1078,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_4",
+"x": 1091,
+"y": 1027,
+"sort": 1078,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_5",
+"x": 736,
+"y": 634,
+"sort": 684,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_6",
+"x": 736,
+"y": 813,
+"sort": 864,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_7",
+"x": 1299,
+"y": 634,
+"sort": 684,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_8",
+"x": 1299,
+"y": 813,
+"sort": 864,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "tree_a",
+"node": "tree_a_1",
+"x": 750,
+"y": 489,
+"sort": 563,
+"layer": "props",
+"w": 62,
+"h": 74
+},
+{
+"name": "tree_a",
+"node": "tree_a_2",
+"x": 1236,
+"y": 489,
+"sort": 563,
+"layer": "props",
+"w": 62,
+"h": 74
+},
+{
+"name": "tree_d",
+"node": "tree_d_1",
+"x": 754,
+"y": 925,
+"sort": 992,
+"layer": "props",
+"w": 54,
+"h": 67
+},
+{
+"name": "tree_d",
+"node": "tree_d_2",
+"x": 1240,
+"y": 925,
+"sort": 992,
+"layer": "props",
+"w": 54,
+"h": 67
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_1",
+"x": 708,
+"y": 482,
+"sort": 505,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_2",
+"x": 1309,
+"y": 482,
+"sort": 505,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_3",
+"x": 708,
+"y": 1013,
+"sort": 1036,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_4",
+"x": 1309,
+"y": 1013,
+"sort": 1036,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "planter_a",
+"node": "planter_a_1",
+"x": 709,
+"y": 596,
+"sort": 633,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "planter_a",
+"node": "planter_a_2",
+"x": 1305,
+"y": 596,
+"sort": 633,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "planter_a",
+"node": "planter_a_3",
+"x": 709,
+"y": 890,
+"sort": 928,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "planter_a",
+"node": "planter_a_4",
+"x": 1305,
+"y": 890,
+"sort": 928,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "well",
+"node": "well_1",
+"x": 1214,
+"y": 440,
+"sort": 492,
+"layer": "props",
+"w": 43,
+"h": 53
+},
+{
+"name": "counter_auction",
+"node": "counter_auction_1",
+"x": 976,
+"y": 348,
+"sort": 377,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_9",
+"x": 890,
+"y": 311,
+"sort": 361,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_10",
+"x": 1146,
+"y": 311,
+"sort": 361,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "potted_flower",
+"node": "potted_flower_1",
+"x": 945,
+"y": 324,
+"sort": 352,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "potted_flower",
+"node": "potted_flower_2",
+"x": 1085,
+"y": 324,
+"sort": 352,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "planter_a",
+"node": "planter_a_5",
+"x": 783,
+"y": 327,
+"sort": 364,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "planter_a",
+"node": "planter_a_6",
+"x": 1231,
+"y": 327,
+"sort": 364,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "counter_bank",
+"node": "counter_bank_1",
+"x": 208,
+"y": 348,
+"sort": 377,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "guard_post",
+"node": "guard_post_1",
+"x": 134,
+"y": 309,
+"sort": 377,
+"layer": "props",
+"w": 52,
+"h": 69
+},
+{
+"name": "guard_post",
+"node": "guard_post_2",
+"x": 326,
+"y": 309,
+"sort": 377,
+"layer": "props",
+"w": 52,
+"h": 69
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_11",
+"x": 403,
+"y": 317,
+"sort": 368,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_12",
+"x": 102,
+"y": 317,
+"sort": 368,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "counter_storage",
+"node": "counter_storage_1",
+"x": 504,
+"y": 348,
+"sort": 377,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "crate_0",
+"node": "crate_0_1",
+"x": 457,
+"y": 342,
+"sort": 361,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "barrel_a",
+"node": "barrel_a_1",
+"x": 490,
+"y": 328,
+"sort": 352,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "crate_1",
+"node": "crate_1_1",
+"x": 604,
+"y": 338,
+"sort": 358,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "sack_brown",
+"node": "sack_brown_1",
+"x": 581,
+"y": 348,
+"sort": 364,
+"layer": "props",
+"w": 16,
+"h": 17
+},
+{
+"name": "bush_a",
+"node": "bush_a_1",
+"x": 594,
+"y": 260,
+"sort": 281,
+"layer": "props",
+"w": 28,
+"h": 22
+},
+{
+"name": "bush_a",
+"node": "bush_a_2",
+"x": 418,
+"y": 285,
+"sort": 307,
+"layer": "props",
+"w": 28,
+"h": 22
+},
+{
+"name": "tree_b",
+"node": "tree_b_1",
+"x": 69,
+"y": 143,
+"sort": 208,
+"layer": "props",
+"w": 48,
+"h": 65
+},
+{
+"name": "counter_relic",
+"node": "counter_relic_1",
+"x": 1531,
+"y": 348,
+"sort": 377,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "counter_rare",
+"node": "counter_rare_1",
+"x": 1749,
+"y": 348,
+"sort": 377,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "case_relic",
+"node": "case_relic_1",
+"x": 1474,
+"y": 326,
+"sort": 361,
+"layer": "props",
+"w": 48,
+"h": 36
+},
+{
+"name": "case_gem",
+"node": "case_gem_1",
+"x": 1838,
+"y": 326,
+"sort": 361,
+"layer": "props",
+"w": 48,
+"h": 36
+},
+{
+"name": "pedestal_cyan",
+"node": "pedestal_cyan_1",
+"x": 1638,
+"y": 301,
+"sort": 352,
+"layer": "props",
+"w": 26,
+"h": 51
+},
+{
+"name": "pedestal_violet",
+"node": "pedestal_violet_1",
+"x": 1696,
+"y": 301,
+"sort": 352,
+"layer": "props",
+"w": 26,
+"h": 51
+},
+{
+"name": "crystal_cyan",
+"node": "crystal_cyan_1",
+"x": 1419,
+"y": 334,
+"sort": 361,
+"layer": "props",
+"w": 17,
+"h": 28
+},
+{
+"name": "crystal_violet",
+"node": "crystal_violet_1",
+"x": 1924,
+"y": 334,
+"sort": 361,
+"layer": "props",
+"w": 17,
+"h": 28
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_13",
+"x": 1414,
+"y": 263,
+"sort": 313,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_14",
+"x": 1939,
+"y": 263,
+"sort": 313,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "counter_weapon",
+"node": "counter_weapon_1",
+"x": 200,
+"y": 668,
+"sort": 697,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "rack_sword",
+"node": "rack_sword_1",
+"x": 121,
+"y": 645,
+"sort": 681,
+"layer": "props",
+"w": 52,
+"h": 37
+},
+{
+"name": "rack_spear",
+"node": "rack_spear_1",
+"x": 307,
+"y": 641,
+"sort": 681,
+"layer": "props",
+"w": 52,
+"h": 41
+},
+{
+"name": "lantern_ground",
+"node": "lantern_ground_1",
+"x": 362,
+"y": 634,
+"sort": 656,
+"layer": "props",
+"w": 13,
+"h": 22
+},
+{
+"name": "barrel_a",
+"node": "barrel_a_2",
+"x": 97,
+"y": 635,
+"sort": 659,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "counter_armor",
+"node": "counter_armor_1",
+"x": 456,
+"y": 668,
+"sort": 697,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "mannequin_a",
+"node": "mannequin_a_1",
+"x": 397,
+"y": 623,
+"sort": 678,
+"layer": "props",
+"w": 26,
+"h": 55
+},
+{
+"name": "mannequin_b",
+"node": "mannequin_b_1",
+"x": 569,
+"y": 623,
+"sort": 678,
+"layer": "props",
+"w": 26,
+"h": 55
+},
+{
+"name": "rack_shield",
+"node": "rack_shield_1",
+"x": 582,
+"y": 636,
+"sort": 672,
+"layer": "props",
+"w": 52,
+"h": 36
+},
+{
+"name": "counter_enchant",
+"node": "counter_enchant_1",
+"x": 1528,
+"y": 668,
+"sort": 697,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "pedestal_cyan",
+"node": "pedestal_cyan_2",
+"x": 1453,
+"y": 627,
+"sort": 678,
+"layer": "props",
+"w": 26,
+"h": 51
+},
+{
+"name": "pedestal_violet",
+"node": "pedestal_violet_2",
+"x": 1661,
+"y": 627,
+"sort": 678,
+"layer": "props",
+"w": 26,
+"h": 51
+},
+{
+"name": "crystal_green",
+"node": "crystal_green_1",
+"x": 1419,
+"y": 625,
+"sort": 652,
+"layer": "props",
+"w": 17,
+"h": 28
+},
+{
+"name": "crystal_cyan",
+"node": "crystal_cyan_2",
+"x": 1713,
+"y": 631,
+"sort": 659,
+"layer": "props",
+"w": 17,
+"h": 28
+},
+{
+"name": "shelf_scrolls",
+"node": "shelf_scrolls_1",
+"x": 1484,
+"y": 582,
+"sort": 627,
+"layer": "props",
+"w": 40,
+"h": 45
+},
+{
+"name": "counter_special",
+"node": "counter_special_1",
+"x": 1784,
+"y": 668,
+"sort": 697,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "crate_ore",
+"node": "crate_ore_1",
+"x": 1744,
+"y": 646,
+"sort": 665,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "barrel_b",
+"node": "barrel_b_1",
+"x": 1898,
+"y": 642,
+"sort": 665,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "sack_cream",
+"node": "sack_cream_1",
+"x": 1880,
+"y": 668,
+"sort": 684,
+"layer": "props",
+"w": 16,
+"h": 17
+},
+{
+"name": "basket_herb",
+"node": "basket_herb_1",
+"x": 1769,
+"y": 674,
+"sort": 688,
+"layer": "props",
+"w": 20,
+"h": 14
+},
+{
+"name": "counter_blacksmith",
+"node": "counter_blacksmith_1",
+"x": 240,
+"y": 1020,
+"sort": 1049,
+"layer": "props",
+"w": 64,
+"h": 30
+},
+{
+"name": "anvil",
+"node": "anvil_1",
+"x": 157,
+"y": 997,
+"sort": 1030,
+"layer": "props",
+"w": 31,
+"h": 33
+},
+{
+"name": "furnace",
+"node": "furnace_1",
+"x": 450,
+"y": 867,
+"sort": 940,
+"layer": "props",
+"w": 60,
+"h": 74
+},
+{
+"name": "tool_rack",
+"node": "tool_rack_1",
+"x": 567,
+"y": 890,
+"sort": 928,
+"layer": "props",
+"w": 44,
+"h": 38
+},
+{
+"name": "anvil",
+"node": "anvil_2",
+"x": 394,
+"y": 965,
+"sort": 998,
+"layer": "props",
+"w": 31,
+"h": 33
+},
+{
+"name": "trough",
+"node": "trough_1",
+"x": 554,
+"y": 985,
+"sort": 1004,
+"layer": "props",
+"w": 44,
+"h": 20
+},
+{
+"name": "crate_ore",
+"node": "crate_ore_2",
+"x": 425,
+"y": 854,
+"sort": 873,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "barrel_a",
+"node": "barrel_a_3",
+"x": 599,
+"y": 853,
+"sort": 876,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "barrel_b",
+"node": "barrel_b_2",
+"x": 417,
+"y": 891,
+"sort": 915,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "stall_fruit_back",
+"node": "stall_fruit_back_1",
+"x": 112,
+"y": 1147,
+"sort": 1197,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_fruit_counter",
+"node": "stall_fruit_counter_1",
+"x": 112,
+"y": 1205,
+"sort": 1235,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_veg_back",
+"node": "stall_veg_back_1",
+"x": 230,
+"y": 1147,
+"sort": 1197,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_veg_counter",
+"node": "stall_veg_counter_1",
+"x": 230,
+"y": 1205,
+"sort": 1235,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_bread_back",
+"node": "stall_bread_back_1",
+"x": 349,
+"y": 1147,
+"sort": 1197,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_bread_counter",
+"node": "stall_bread_counter_1",
+"x": 349,
+"y": 1205,
+"sort": 1235,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_herb_back",
+"node": "stall_herb_back_1",
+"x": 467,
+"y": 1147,
+"sort": 1197,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_herb_counter",
+"node": "stall_herb_counter_1",
+"x": 467,
+"y": 1205,
+"sort": 1235,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_potion_back",
+"node": "stall_potion_back_1",
+"x": 163,
+"y": 1294,
+"sort": 1344,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_potion_counter",
+"node": "stall_potion_counter_1",
+"x": 163,
+"y": 1352,
+"sort": 1382,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_food_back",
+"node": "stall_food_back_1",
+"x": 278,
+"y": 1294,
+"sort": 1344,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_food_counter",
+"node": "stall_food_counter_1",
+"x": 278,
+"y": 1352,
+"sort": 1382,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_material_back",
+"node": "stall_material_back_1",
+"x": 394,
+"y": 1294,
+"sort": 1344,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_material_counter",
+"node": "stall_material_counter_1",
+"x": 394,
+"y": 1352,
+"sort": 1382,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_general_wide_back",
+"node": "stall_general_wide_back_1",
+"x": 515,
+"y": 1294,
+"sort": 1344,
+"layer": "props",
+"w": 128,
+"h": 70
+},
+{
+"name": "stall_general_wide_counter",
+"node": "stall_general_wide_counter_1",
+"x": 515,
+"y": 1352,
+"sort": 1382,
+"layer": "props",
+"w": 128,
+"h": 30
+},
+{
+"name": "cart_apple",
+"node": "cart_apple_1",
+"x": 92,
+"y": 1300,
+"sort": 1337,
+"layer": "props",
+"w": 59,
+"h": 38
+},
+{
+"name": "umbrella_red",
+"node": "umbrella_red_1",
+"x": 570,
+"y": 1111,
+"sort": 1196,
+"layer": "props",
+"w": 75,
+"h": 86
+},
+{
+"name": "crate_fruit",
+"node": "crate_fruit_1",
+"x": 83,
+"y": 1164,
+"sort": 1184,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "basket_apple",
+"node": "basket_apple_1",
+"x": 89,
+"y": 1247,
+"sort": 1260,
+"layer": "props",
+"w": 20,
+"h": 14
+},
+{
+"name": "barrel_a",
+"node": "barrel_a_4",
+"x": 612,
+"y": 1275,
+"sort": 1299,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "basket_orange",
+"node": "basket_orange_1",
+"x": 278,
+"y": 1292,
+"sort": 1305,
+"layer": "props",
+"w": 20,
+"h": 14
+},
+{
+"name": "crate_veg",
+"node": "crate_veg_1",
+"x": 444,
+"y": 1279,
+"sort": 1299,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "sack_cream",
+"node": "sack_cream_2",
+"x": 344,
+"y": 1154,
+"sort": 1171,
+"layer": "props",
+"w": 16,
+"h": 17
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_15",
+"x": 218,
+"y": 1261,
+"sort": 1312,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_16",
+"x": 474,
+"y": 1261,
+"sort": 1312,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_17",
+"x": 96,
+"y": 1085,
+"sort": 1136,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_18",
+"x": 608,
+"y": 1085,
+"sort": 1136,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "platform_trade",
+"node": "platform_trade_1",
+"x": 776,
+"y": 1194,
+"sort": 1254,
+"layer": "props",
+"w": 112,
+"h": 60
+},
+{
+"name": "counter_trade",
+"node": "counter_trade_1",
+"x": 792,
+"y": 1205,
+"sort": 1256,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "platform_trade",
+"node": "platform_trade_2",
+"x": 1160,
+"y": 1194,
+"sort": 1254,
+"layer": "props",
+"w": 112,
+"h": 60
+},
+{
+"name": "counter_trade",
+"node": "counter_trade_2",
+"x": 1176,
+"y": 1205,
+"sort": 1256,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "platform_trade",
+"node": "platform_trade_3",
+"x": 776,
+"y": 1290,
+"sort": 1350,
+"layer": "props",
+"w": 112,
+"h": 60
+},
+{
+"name": "counter_trade",
+"node": "counter_trade_3",
+"x": 792,
+"y": 1301,
+"sort": 1352,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "platform_trade",
+"node": "platform_trade_4",
+"x": 1160,
+"y": 1290,
+"sort": 1350,
+"layer": "props",
+"w": 112,
+"h": 60
+},
+{
+"name": "counter_trade",
+"node": "counter_trade_4",
+"x": 1176,
+"y": 1301,
+"sort": 1352,
+"layer": "props",
+"w": 80,
+"h": 30
+},
+{
+"name": "reg_desk",
+"node": "reg_desk_1",
+"x": 801,
+"y": 1127,
+"sort": 1164,
+"layer": "props",
+"w": 88,
+"h": 38
+},
+{
+"name": "auction_board",
+"node": "auction_board_1",
+"x": 1170,
+"y": 1100,
+"sort": 1171,
+"layer": "props",
+"w": 80,
+"h": 71
+},
+{
+"name": "market_board",
+"node": "market_board_1",
+"x": 719,
+"y": 1105,
+"sort": 1164,
+"layer": "props",
+"w": 60,
+"h": 60
+},
+{
+"name": "notice_board",
+"node": "notice_board_1",
+"x": 1283,
+"y": 1115,
+"sort": 1164,
+"layer": "props",
+"w": 46,
+"h": 50
+},
+{
+"name": "bench_wood",
+"node": "bench_wood_1",
+"x": 894,
+"y": 1263,
+"sort": 1286,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_wood",
+"node": "bench_wood_2",
+"x": 1112,
+"y": 1263,
+"sort": 1286,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_19",
+"x": 928,
+"y": 1133,
+"sort": 1184,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_20",
+"x": 1107,
+"y": 1133,
+"sort": 1184,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_21",
+"x": 928,
+"y": 1344,
+"sort": 1395,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_22",
+"x": 1107,
+"y": 1344,
+"sort": 1395,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "banner_green",
+"node": "banner_green_3",
+"x": 916,
+"y": 1038,
+"sort": 1107,
+"layer": "props",
+"w": 23,
+"h": 69
+},
+{
+"name": "banner_red",
+"node": "banner_red_3",
+"x": 1108,
+"y": 1038,
+"sort": 1107,
+"layer": "props",
+"w": 23,
+"h": 69
+},
+{
+"name": "sign_post",
+"node": "sign_post_1",
+"x": 904,
+"y": 948,
+"sort": 998,
+"layer": "props",
+"w": 48,
+"h": 50
+},
+{
+"name": "umbrella_red",
+"node": "umbrella_red_2",
+"x": 1505,
+"y": 874,
+"sort": 960,
+"layer": "props",
+"w": 75,
+"h": 86
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_1",
+"x": 1497,
+"y": 937,
+"sort": 963,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_2",
+"x": 1570,
+"y": 937,
+"sort": 963,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "umbrella_green",
+"node": "umbrella_green_1",
+"x": 1626,
+"y": 874,
+"sort": 960,
+"layer": "props",
+"w": 75,
+"h": 86
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_3",
+"x": 1618,
+"y": 937,
+"sort": 963,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_4",
+"x": 1692,
+"y": 937,
+"sort": 963,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "umbrella_blue",
+"node": "umbrella_blue_1",
+"x": 1748,
+"y": 874,
+"sort": 960,
+"layer": "props",
+"w": 75,
+"h": 86
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_5",
+"x": 1740,
+"y": 937,
+"sort": 963,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_6",
+"x": 1813,
+"y": 937,
+"sort": 963,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "table_round_wood",
+"node": "table_round_wood_1",
+"x": 1491,
+"y": 1014,
+"sort": 1046,
+"layer": "props",
+"w": 38,
+"h": 32
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_7",
+"x": 1469,
+"y": 1027,
+"sort": 1052,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_8",
+"x": 1533,
+"y": 1027,
+"sort": 1052,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "table_round_wood",
+"node": "table_round_wood_2",
+"x": 1613,
+"y": 1014,
+"sort": 1046,
+"layer": "props",
+"w": 38,
+"h": 32
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_9",
+"x": 1591,
+"y": 1027,
+"sort": 1052,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_10",
+"x": 1655,
+"y": 1027,
+"sort": 1052,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "table_round_wood",
+"node": "table_round_wood_3",
+"x": 1735,
+"y": 1014,
+"sort": 1046,
+"layer": "props",
+"w": 38,
+"h": 32
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_11",
+"x": 1713,
+"y": 1027,
+"sort": 1052,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "chair_wood",
+"node": "chair_wood_12",
+"x": 1777,
+"y": 1027,
+"sort": 1052,
+"layer": "props",
+"w": 18,
+"h": 26
+},
+{
+"name": "stall_bread_back",
+"node": "stall_bread_back_2",
+"x": 1469,
+"y": 1076,
+"sort": 1126,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_bread_counter",
+"node": "stall_bread_counter_2",
+"x": 1469,
+"y": 1134,
+"sort": 1164,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "stall_food_back",
+"node": "stall_food_back_2",
+"x": 1718,
+"y": 1070,
+"sort": 1120,
+"layer": "props",
+"w": 96,
+"h": 70
+},
+{
+"name": "stall_food_counter",
+"node": "stall_food_counter_2",
+"x": 1718,
+"y": 1128,
+"sort": 1158,
+"layer": "props",
+"w": 96,
+"h": 30
+},
+{
+"name": "small_fountain",
+"node": "small_fountain_1",
+"x": 1473,
+"y": 1266,
+"sort": 1324,
+"layer": "props",
+"w": 62,
+"h": 59
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_5",
+"x": 1425,
+"y": 1257,
+"sort": 1280,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_6",
+"x": 1541,
+"y": 1257,
+"sort": 1280,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_7",
+"x": 1483,
+"y": 1379,
+"sort": 1401,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_23",
+"x": 1594,
+"y": 1056,
+"sort": 1107,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_24",
+"x": 1658,
+"y": 1056,
+"sort": 1107,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_25",
+"x": 1594,
+"y": 1376,
+"sort": 1427,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_26",
+"x": 1658,
+"y": 1376,
+"sort": 1427,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_ground",
+"node": "lantern_ground_2",
+"x": 1677,
+"y": 1271,
+"sort": 1292,
+"layer": "props",
+"w": 13,
+"h": 22
+},
+{
+"name": "lantern_ground",
+"node": "lantern_ground_3",
+"x": 1901,
+"y": 1258,
+"sort": 1280,
+"layer": "props",
+"w": 13,
+"h": 22
+},
+{
+"name": "tree_d",
+"node": "tree_d_3",
+"x": 1400,
+"y": 1034,
+"sort": 1100,
+"layer": "props",
+"w": 54,
+"h": 67
+},
+{
+"name": "tree_a",
+"node": "tree_a_3",
+"x": 1870,
+"y": 880,
+"sort": 953,
+"layer": "props",
+"w": 62,
+"h": 74
+},
+{
+"name": "tree_b",
+"node": "tree_b_2",
+"x": 1877,
+"y": 1061,
+"sort": 1126,
+"layer": "props",
+"w": 48,
+"h": 65
+},
+{
+"name": "tree_c",
+"node": "tree_c_1",
+"x": 1827,
+"y": 1323,
+"sort": 1420,
+"layer": "props",
+"w": 97,
+"h": 98
+},
+{
+"name": "flowerbed_b",
+"node": "flowerbed_b_1",
+"x": 1392,
+"y": 1404,
+"sort": 1440,
+"layer": "props",
+"w": 96,
+"h": 36
+},
+{
+"name": "flowerbed_c",
+"node": "flowerbed_c_3",
+"x": 1773,
+"y": 1398,
+"sort": 1433,
+"layer": "props",
+"w": 64,
+"h": 36
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_5",
+"x": 1680,
+"y": 1179,
+"sort": 1203,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_6",
+"x": 1860,
+"y": 1173,
+"sort": 1196,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_a",
+"node": "bush_a_3",
+"x": 1714,
+"y": 1373,
+"sort": 1395,
+"layer": "props",
+"w": 28,
+"h": 22
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_7",
+"x": 1482,
+"y": 1058,
+"sort": 1081,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_8",
+"x": 1840,
+"y": 1058,
+"sort": 1081,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "potted_flower",
+"node": "potted_flower_3",
+"x": 1450,
+"y": 874,
+"sort": 902,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "potted_flower",
+"node": "potted_flower_4",
+"x": 1841,
+"y": 855,
+"sort": 883,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "flowerbed_b",
+"node": "flowerbed_b_2",
+"x": 1584,
+"y": 815,
+"sort": 851,
+"layer": "props",
+"w": 96,
+"h": 36
+},
+{
+"name": "guard_post",
+"node": "guard_post_3",
+"x": 723,
+"y": 1358,
+"sort": 1427,
+"layer": "props",
+"w": 52,
+"h": 69
+},
+{
+"name": "guard_post",
+"node": "guard_post_4",
+"x": 1273,
+"y": 1358,
+"sort": 1427,
+"layer": "props",
+"w": 52,
+"h": 69
+},
+{
+"name": "sign_post",
+"node": "sign_post_2",
+"x": 1205,
+"y": 1102,
+"sort": 1152,
+"layer": "props",
+"w": 48,
+"h": 50
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_27",
+"x": 915,
+"y": 1171,
+"sort": 1222,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_28",
+"x": 1120,
+"y": 1171,
+"sort": 1222,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "umbrella_blue",
+"node": "umbrella_blue_2",
+"x": 695,
+"y": 1220,
+"sort": 1305,
+"layer": "props",
+"w": 75,
+"h": 86
+},
+{
+"name": "umbrella_red",
+"node": "umbrella_red_3",
+"x": 1278,
+"y": 1220,
+"sort": 1305,
+"layer": "props",
+"w": 75,
+"h": 86
+},
+{
+"name": "well",
+"node": "well_2",
+"x": 711,
+"y": 1381,
+"sort": 1433,
+"layer": "props",
+"w": 43,
+"h": 53
+},
+{
+"name": "planter_a",
+"node": "planter_a_7",
+"x": 1301,
+"y": 1370,
+"sort": 1408,
+"layer": "props",
+"w": 34,
+"h": 38
+},
+{
+"name": "potted_flower",
+"node": "potted_flower_5",
+"x": 983,
+"y": 1418,
+"sort": 1446,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "potted_flower",
+"node": "potted_flower_6",
+"x": 1047,
+"y": 1418,
+"sort": 1446,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_9",
+"x": 714,
+"y": 1070,
+"sort": 1094,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_10",
+"x": 1303,
+"y": 1070,
+"sort": 1094,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_8",
+"x": 901,
+"y": 1174,
+"sort": 1196,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_stone",
+"node": "bench_stone_9",
+"x": 1105,
+"y": 1174,
+"sort": 1196,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_29",
+"x": 186,
+"y": 423,
+"sort": 473,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_30",
+"x": 378,
+"y": 423,
+"sort": 473,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_31",
+"x": 538,
+"y": 423,
+"sort": 473,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_32",
+"x": 1434,
+"y": 423,
+"sort": 473,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_33",
+"x": 1626,
+"y": 423,
+"sort": 473,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_34",
+"x": 1818,
+"y": 423,
+"sort": 473,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_35",
+"x": 666,
+"y": 509,
+"sort": 560,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_36",
+"x": 666,
+"y": 861,
+"sort": 912,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_37",
+"x": 1370,
+"y": 509,
+"sort": 560,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_38",
+"x": 1370,
+"y": 861,
+"sort": 912,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_39",
+"x": 186,
+"y": 1075,
+"sort": 1126,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_40",
+"x": 378,
+"y": 1075,
+"sort": 1126,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_41",
+"x": 1434,
+"y": 1075,
+"sort": 1126,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "lantern_post",
+"node": "lantern_post_42",
+"x": 1786,
+"y": 1075,
+"sort": 1126,
+"layer": "props",
+"w": 13,
+"h": 51
+},
+{
+"name": "bush_a",
+"node": "bush_a_4",
+"x": 79,
+"y": 570,
+"sort": 592,
+"layer": "props",
+"w": 28,
+"h": 22
+},
+{
+"name": "bush_a",
+"node": "bush_a_5",
+"x": 79,
+"y": 762,
+"sort": 784,
+"layer": "props",
+"w": 28,
+"h": 22
+},
+{
+"name": "tree_b",
+"node": "tree_b_3",
+"x": 66,
+"y": 863,
+"sort": 928,
+"layer": "props",
+"w": 48,
+"h": 65
+},
+{
+"name": "bush_a",
+"node": "bush_a_6",
+"x": 1938,
+"y": 554,
+"sort": 576,
+"layer": "props",
+"w": 28,
+"h": 22
+},
+{
+"name": "bush_flower",
+"node": "bush_flower_11",
+"x": 1936,
+"y": 744,
+"sort": 768,
+"layer": "props",
+"w": 31,
+"h": 24
+},
+{
+"name": "tree_b",
+"node": "tree_b_4",
+"x": 1928,
+"y": 927,
+"sort": 992,
+"layer": "props",
+"w": 48,
+"h": 65
+},
+{
+"name": "bench_wood",
+"node": "bench_wood_3",
+"x": 619,
+"y": 316,
+"sort": 339,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "bench_wood",
+"node": "bench_wood_4",
+"x": 1355,
+"y": 316,
+"sort": 339,
+"layer": "props",
+"w": 42,
+"h": 23
+},
+{
+"name": "barrel_a",
+"node": "barrel_a_5",
+"x": 247,
+"y": 450,
+"sort": 473,
+"layer": "props",
+"w": 18,
+"h": 24
+},
+{
+"name": "crate_1",
+"node": "crate_1_2",
+"x": 1494,
+"y": 454,
+"sort": 473,
+"layer": "props",
+"w": 20,
+"h": 20
+},
+{
+"name": "potted_a",
+"node": "potted_a_1",
+"x": 1719,
+"y": 446,
+"sort": 473,
+"layer": "props",
+"w": 18,
+"h": 28
+},
+{
+"name": "potted_a",
+"node": "potted_a_2",
+"x": 119,
+"y": 446,
+"sort": 473,
+"layer": "props",
+"w": 18,
+"h": 28
+}
+]

@@ -1,0 +1,198 @@
+{
+  "id": "archer",
+  "name": "Kaelen",
+  "sheet_dir": "archer",
+  "stats": {
+    "max_hp": 400,
+    "defense": 5,
+    "attack_power": 95,
+    "crit_chance": 15.0,
+    "crit_damage": 1.6,
+    "hitstun_frames": 18,
+    "post_hit_invuln_frames": 30
+  },
+  "movement": {
+    "walk_speed": 72,
+    "run_speed": 112,
+    "run_threshold": 0.6,
+    "acceleration": 1200,
+    "deceleration": 1800
+  },
+  "resource": {
+    "id": "focus",
+    "label": "lbl_focus",
+    "max": 100.0,
+    "start": 0.0,
+    "regen_per_sec": 0.0,
+    "color": "e8cf6a"
+  },
+  "aim_assist": {
+    "range": 230.0,
+    "cone_deg": 360.0
+  },
+  "default_slots": [
+    "piercing_round",
+    "deadeye_shot",
+    "rolling_shot",
+    "storm_barrage"
+  ],
+  "focus": {
+    "still_gain_per_sec": 6.0,
+    "still_delay": 0.5,
+    "hit_gain": 5.0,
+    "deadeye_bonus_per_point": 0.02
+  },
+  "basic": {
+    "name": "Quick Shot",
+    "desc": "Bắn đạn nhanh, vừa di chuyển vừa bắn. Mỗi phát trúng tăng Focus.",
+    "icon": "quick_shot",
+    "cooldown": 0.0,
+    "cost": 0,
+    "total_frames": 18,
+    "move_mult": 0.6,
+    "events": [
+      {
+        "frame": 6,
+        "type": "projectile",
+        "speed": 320,
+        "range": 190,
+        "damage_mult": 0.7,
+        "radius": 5,
+        "pierce": 0,
+        "element": "physical",
+        "color": "e8cf6a",
+        "hit_gain": 5.0
+      }
+    ]
+  },
+  "skills": {
+    "piercing_round": {
+      "name": "Piercing Round",
+      "desc": "Viên đạn xuyên thấu mọi kẻ địch trên đường bay.",
+      "icon": "piercing_round",
+      "branch": "offensive",
+      "cooldown": 5.0,
+      "cost": 0,
+      "total_frames": 30,
+      "move_mult": 0.2,
+      "events": [
+        {
+          "frame": 10,
+          "type": "projectile",
+          "speed": 420,
+          "range": 270,
+          "damage_mult": 1.7,
+          "radius": 6,
+          "pierce": -1,
+          "knockback": 20,
+          "element": "physical",
+          "color": "e8cf6a"
+        }
+      ]
+    },
+    "deadeye_shot": {
+      "name": "Deadeye Shot",
+      "desc": "Ngắm bắn tầm xa. Tiêu hao toàn bộ Focus để tăng sát thương, dễ chí mạng.",
+      "icon": "deadeye_shot",
+      "branch": "special",
+      "cooldown": 10.0,
+      "cost": 0,
+      "total_frames": 60,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "frame": 1,
+          "type": "telegraph",
+          "shape": "line",
+          "length": 300,
+          "width": 4,
+          "duration_frames": 40,
+          "color": "ff5040"
+        },
+        {
+          "frame": 42,
+          "type": "projectile",
+          "speed": 800,
+          "range": 340,
+          "damage_mult": 3.2,
+          "radius": 5,
+          "pierce": 2,
+          "knockback": 50,
+          "stagger": 2.0,
+          "crit_bonus": 50.0,
+          "element": "physical",
+          "color": "ffffff",
+          "uses_focus": true,
+          "aim": "facing"
+        }
+      ]
+    },
+    "rolling_shot": {
+      "name": "Rolling Shot",
+      "desc": "Lăn né (bất tử ngắn) rồi bắn trả 3 viên đạn.",
+      "icon": "rolling_shot",
+      "branch": "mobility",
+      "cooldown": 7.0,
+      "cost": 0,
+      "total_frames": 28,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "from": 1,
+          "to": 10,
+          "type": "invuln"
+        },
+        {
+          "from": 1,
+          "to": 9,
+          "type": "motion",
+          "distance": 85,
+          "direction": "input_or_backward"
+        },
+        {
+          "frame": 14,
+          "type": "projectile",
+          "count": 3,
+          "spread_deg": 16,
+          "speed": 380,
+          "range": 210,
+          "damage_mult": 0.9,
+          "radius": 5,
+          "pierce": 0,
+          "knockback": 15,
+          "element": "physical",
+          "color": "e8cf6a"
+        }
+      ]
+    },
+    "storm_barrage": {
+      "name": "Storm Barrage",
+      "desc": "Chiêu cuối: xả loạt đạn bão táp tự ngắm vào kẻ địch gần nhất.",
+      "icon": "storm_barrage",
+      "branch": "special",
+      "cooldown": 30.0,
+      "cost": 0,
+      "total_frames": 104,
+      "move_mult": 0.0,
+      "events": [
+        {
+          "frame": 16,
+          "repeat": {
+            "to": 92,
+            "every": 4
+          },
+          "type": "projectile",
+          "jitter_deg": 9,
+          "speed": 460,
+          "range": 240,
+          "damage_mult": 0.5,
+          "radius": 5,
+          "pierce": 0,
+          "knockback": 10,
+          "element": "physical",
+          "color": "ffe9a0"
+        }
+      ]
+    }
+  }
+}

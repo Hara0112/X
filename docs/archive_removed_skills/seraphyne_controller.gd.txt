@@ -1,0 +1,57 @@
+class_name SeraphyneController
+extends HeroBase
+## Seraphyne - Pháp sư Nguyệt Tinh. Cơ chế riêng: CỘNG HƯỞNG NGUYÊN TỐ.
+##  - Mỗi lần tung skill có nguyên tố KHÁC với skill trước đó, nhận 1 điểm Cộng hưởng (tối đa 3).
+##  - Điểm hết hạn sau vài giây. Astral Bolt kế tiếp tiêu hao toàn bộ điểm: mạnh hơn và nổ lan.
+##  - Mana hồi dần theo thời gian; Astral Bolt trúng sẽ hồi thêm mana.
+
+var charges := 0
+var _last_element := ""
+var _decay_left := 0.0
+var _res: Dictionary = {}
+
+
+func _hero_ready() -> void:
+    _res = cfg["resonance"]
+
+
+func _hero_tick(delta: float) -> void:
+    if charges > 0:
+        _decay_left -= delta
+        if _decay_left <= 0.0:
+            charges = 0
+            _last_element = ""
+
+
+func _on_skill_started(id: String) -> void:
+    if id == "basic":
+        return
+    var element := str(skills.def_of(id).get("element", ""))
+    if element == "":
+        return
+    if element != _last_element:
+        charges = mini(charges + 1, int(_res["max_charges"]))
+        _decay_left = float(_res["decay_seconds"])
+    _last_element = element
+
+
+func _modify_event(_skill_id: String, ev: Dictionary) -> Dictionary:
+    if not ev.get("is_basic_bolt", false) or charges <= 0:
+        return ev
+    var e := ev.duplicate()
+    e["damage_mult"] = float(ev["damage_mult"]) * (1.0 + float(_res["bonus_per_charge"]) * charges)
+    e["explode_radius"] = 22.0 + float(_res["explode_radius_per_charge"]) * charges
+    e["radius"] = float(ev.get("radius", 6.0)) + 1.5 * charges
+    e["color"] = "e6d8ff"
+    charges = 0
+    _last_element = ""
+    return e
+
+
+func _on_hit_dealt(_target: Node, _info: Dictionary, ev: Dictionary) -> void:
+    if ev.get("is_basic_bolt", false):
+        add_resource(float(_res["basic_mana_gain"]))
+
+
+func hud_extra() -> Dictionary:
+    return {"label": "lbl_res", "count": charges, "max": int(_res.get("max_charges", 3)), "color": Color("b08cff")}
